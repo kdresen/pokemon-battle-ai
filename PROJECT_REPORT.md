@@ -4,6 +4,8 @@
 
 Monte Carlo Tree Search (MCTS) won **1,102 of 1,500 battles (73.5%)**, the best overall record. Greedy finished just 43 wins behind while averaging 0.0134 milliseconds per decision, compared with 347 milliseconds for MCTS. The biggest surprise was the result against depth-3 Minimax. Greedy won 358 of their 500 battles, including every game in which both agents had the same roster.
 
+The Public Github project repository can be found at [kdresen-github-link](https://github.com/kdresen/pokemon-battle-ai). You have full permission to copy and use it for future BYU CS classes.
+
 ## Goal and implementation
 
 My goal was to build a small battle simulator where different AI algorithms could play under the same rules. I wanted to find out when looking ahead helped enough to justify the extra computation. I started with two simple strategies, Random and Greedy, then added two search strategies that handle uncertainty differently.
