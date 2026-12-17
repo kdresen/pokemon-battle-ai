@@ -1,0 +1,127 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    11
+  ],
+  "first_seed": 47221,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "minimax": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 17,
+      "decision_ns": 1242115000,
+      "damage": 697,
+      "switches": 2,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 1,
+      "stat_moves": 0,
+      "moves": {
+        "Psychic": 2,
+        "Thunderbolt": 2,
+        "Earthquake": 1,
+        "Dragon Claw": 2,
+        "Surf": 2,
+        "Ice Shard": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 73.06558823529411
+    },
+    "mcts": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 17,
+      "decision_ns": 5180951400,
+      "damage": 608,
+      "switches": 0,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 1,
+      "stat_moves": 4,
+      "moves": {
+        "Psychic": 4,
+        "Vacuum Wave": 1,
+        "Surf": 3,
+        "Swords Dance": 1,
+        "Bulk Up": 1,
+        "Fire Punch": 1,
+        "Ice Beam": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 304.76184705882355
+    }
+  },
+  "matchups": {
+    "minimax vs mcts": {
+      "minimax": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 17,
+        "decision_ns": 1242115000,
+        "damage": 697,
+        "switches": 2,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 1,
+        "stat_moves": 0,
+        "moves": {
+          "Psychic": 2,
+          "Thunderbolt": 2,
+          "Earthquake": 1,
+          "Dragon Claw": 2,
+          "Surf": 2,
+          "Ice Shard": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 73.06558823529411
+      },
+      "mcts": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 17,
+        "decision_ns": 5180951400,
+        "damage": 608,
+        "switches": 0,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 1,
+        "stat_moves": 4,
+        "moves": {
+          "Psychic": 4,
+          "Vacuum Wave": 1,
+          "Surf": 3,
+          "Swords Dance": 1,
+          "Bulk Up": 1,
+          "Fire Punch": 1,
+          "Ice Beam": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 304.76184705882355
+      }
+    }
+  }
+}

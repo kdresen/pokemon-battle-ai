@@ -1,0 +1,121 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    5
+  ],
+  "first_seed": 47081,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 18,
+      "decision_ns": 53500,
+      "damage": 581,
+      "switches": 3,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 4,
+      "stat_moves": 0,
+      "moves": {
+        "Mach Punch": 2,
+        "Surf": 2,
+        "Quick Attack": 2,
+        "Ice Beam": 1,
+        "Thunderbolt": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 0.002972222222222222
+    },
+    "greedy": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 17,
+      "decision_ns": 264000,
+      "damage": 749,
+      "switches": 0,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 4,
+      "priority_moves": 2,
+      "stat_moves": 0,
+      "moves": {
+        "Blaze Kick": 2,
+        "Thunderbolt": 2,
+        "Surf": 2,
+        "Ice Beam": 2,
+        "Mach Punch": 2
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 0.015529411764705884
+    }
+  },
+  "matchups": {
+    "random vs greedy": {
+      "random": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 18,
+        "decision_ns": 53500,
+        "damage": 581,
+        "switches": 3,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 4,
+        "stat_moves": 0,
+        "moves": {
+          "Mach Punch": 2,
+          "Surf": 2,
+          "Quick Attack": 2,
+          "Ice Beam": 1,
+          "Thunderbolt": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 0.002972222222222222
+      },
+      "greedy": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 17,
+        "decision_ns": 264000,
+        "damage": 749,
+        "switches": 0,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 4,
+        "priority_moves": 2,
+        "stat_moves": 0,
+        "moves": {
+          "Blaze Kick": 2,
+          "Thunderbolt": 2,
+          "Surf": 2,
+          "Ice Beam": 2,
+          "Mach Punch": 2
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 0.015529411764705884
+      }
+    }
+  }
+}

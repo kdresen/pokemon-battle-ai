@@ -1,0 +1,121 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    5
+  ],
+  "first_seed": 47051,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 24,
+      "decisions": 28,
+      "decision_ns": 118700,
+      "damage": 560,
+      "switches": 10,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 0,
+      "stat_moves": 5,
+      "moves": {
+        "Bulk Up": 1,
+        "Dragon Claw": 2,
+        "Swords Dance": 3,
+        "Leer": 1,
+        "Psychic": 6
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 12.0,
+      "mean_decision_ms": 0.0042392857142857145
+    },
+    "greedy": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 24,
+      "decisions": 26,
+      "decision_ns": 541100,
+      "damage": 852,
+      "switches": 0,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 7,
+      "stat_moves": 0,
+      "moves": {
+        "Blaze Kick": 8,
+        "Crunch": 2,
+        "Earthquake": 4,
+        "Mach Punch": 7,
+        "Fire Punch": 1
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 12.0,
+      "mean_decision_ms": 0.02081153846153846
+    }
+  },
+  "matchups": {
+    "random vs greedy": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 24,
+        "decisions": 28,
+        "decision_ns": 118700,
+        "damage": 560,
+        "switches": 10,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 0,
+        "stat_moves": 5,
+        "moves": {
+          "Bulk Up": 1,
+          "Dragon Claw": 2,
+          "Swords Dance": 3,
+          "Leer": 1,
+          "Psychic": 6
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 12.0,
+        "mean_decision_ms": 0.0042392857142857145
+      },
+      "greedy": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 24,
+        "decisions": 26,
+        "decision_ns": 541100,
+        "damage": 852,
+        "switches": 0,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 7,
+        "stat_moves": 0,
+        "moves": {
+          "Blaze Kick": 8,
+          "Crunch": 2,
+          "Earthquake": 4,
+          "Mach Punch": 7,
+          "Fire Punch": 1
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 12.0,
+        "mean_decision_ms": 0.02081153846153846
+      }
+    }
+  }
+}

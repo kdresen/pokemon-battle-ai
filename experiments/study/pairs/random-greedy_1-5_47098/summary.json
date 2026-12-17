@@ -1,0 +1,117 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    5
+  ],
+  "first_seed": 47098,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 18,
+      "decisions": 22,
+      "decision_ns": 55400,
+      "damage": 301,
+      "switches": 4,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 5,
+      "priority_moves": 0,
+      "stat_moves": 4,
+      "moves": {
+        "Ice Beam": 3,
+        "Swords Dance": 4,
+        "Earthquake": 2
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 9.0,
+      "mean_decision_ms": 0.002518181818181818
+    },
+    "greedy": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 18,
+      "decisions": 20,
+      "decision_ns": 292600,
+      "damage": 852,
+      "switches": 0,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 4,
+      "stat_moves": 0,
+      "moves": {
+        "Blaze Kick": 5,
+        "Surf": 4,
+        "Thunderbolt": 2,
+        "Mach Punch": 4,
+        "Fire Punch": 2
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 9.0,
+      "mean_decision_ms": 0.01463
+    }
+  },
+  "matchups": {
+    "random vs greedy": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 18,
+        "decisions": 22,
+        "decision_ns": 55400,
+        "damage": 301,
+        "switches": 4,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 5,
+        "priority_moves": 0,
+        "stat_moves": 4,
+        "moves": {
+          "Ice Beam": 3,
+          "Swords Dance": 4,
+          "Earthquake": 2
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 9.0,
+        "mean_decision_ms": 0.002518181818181818
+      },
+      "greedy": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 18,
+        "decisions": 20,
+        "decision_ns": 292600,
+        "damage": 852,
+        "switches": 0,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 4,
+        "stat_moves": 0,
+        "moves": {
+          "Blaze Kick": 5,
+          "Surf": 4,
+          "Thunderbolt": 2,
+          "Mach Punch": 4,
+          "Fire Punch": 2
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 9.0,
+        "mean_decision_ms": 0.01463
+      }
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    8
+  ],
+  "first_seed": 47118,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 17,
+      "decision_ns": 50000,
+      "damage": 588,
+      "switches": 2,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 5,
+      "stat_moves": 0,
+      "moves": {
+        "Mach Punch": 2,
+        "Surf": 2,
+        "Thunderbolt": 1,
+        "Earthquake": 2,
+        "Quick Attack": 2,
+        "Ice Shard": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 0.0029411764705882353
+    },
+    "minimax": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 14,
+      "decisions": 16,
+      "decision_ns": 1069879000,
+      "damage": 690,
+      "switches": 2,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 2,
+      "stat_moves": 0,
+      "moves": {
+        "Surf": 3,
+        "Ice Shard": 2,
+        "Blaze Kick": 1,
+        "Thunderbolt": 4
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 7.0,
+      "mean_decision_ms": 66.8674375
+    }
+  },
+  "matchups": {
+    "random vs minimax": {
+      "random": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 17,
+        "decision_ns": 50000,
+        "damage": 588,
+        "switches": 2,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 5,
+        "stat_moves": 0,
+        "moves": {
+          "Mach Punch": 2,
+          "Surf": 2,
+          "Thunderbolt": 1,
+          "Earthquake": 2,
+          "Quick Attack": 2,
+          "Ice Shard": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 0.0029411764705882353
+      },
+      "minimax": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 14,
+        "decisions": 16,
+        "decision_ns": 1069879000,
+        "damage": 690,
+        "switches": 2,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 2,
+        "stat_moves": 0,
+        "moves": {
+          "Surf": 3,
+          "Ice Shard": 2,
+          "Blaze Kick": 1,
+          "Thunderbolt": 4
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 7.0,
+        "mean_decision_ms": 66.8674375
+      }
+    }
+  }
+}

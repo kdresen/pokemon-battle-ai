@@ -1,0 +1,133 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    11
+  ],
+  "first_seed": 47236,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 22,
+      "decisions": 26,
+      "decision_ns": 42000,
+      "damage": 286,
+      "switches": 8,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 2,
+      "stat_moves": 5,
+      "moves": {
+        "Crunch": 3,
+        "Ice Beam": 2,
+        "Bulk Up": 2,
+        "Mach Punch": 1,
+        "Metal Sound": 2,
+        "Vacuum Wave": 1,
+        "Swords Dance": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 11.0,
+      "mean_decision_ms": 0.0016153846153846155
+    },
+    "mcts": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 22,
+      "decisions": 23,
+      "decision_ns": 7710983500,
+      "damage": 912,
+      "switches": 2,
+      "replacements": 1,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 5,
+      "stat_moves": 4,
+      "moves": {
+        "Calm Mind": 1,
+        "Vacuum Wave": 3,
+        "Psychic": 3,
+        "Crunch": 1,
+        "Earthquake": 5,
+        "Fire Punch": 2,
+        "Bulk Up": 1,
+        "Mach Punch": 2,
+        "Leer": 1
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 11.0,
+      "mean_decision_ms": 335.26015217391307
+    }
+  },
+  "matchups": {
+    "random vs mcts": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 22,
+        "decisions": 26,
+        "decision_ns": 42000,
+        "damage": 286,
+        "switches": 8,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 2,
+        "stat_moves": 5,
+        "moves": {
+          "Crunch": 3,
+          "Ice Beam": 2,
+          "Bulk Up": 2,
+          "Mach Punch": 1,
+          "Metal Sound": 2,
+          "Vacuum Wave": 1,
+          "Swords Dance": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 11.0,
+        "mean_decision_ms": 0.0016153846153846155
+      },
+      "mcts": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 22,
+        "decisions": 23,
+        "decision_ns": 7710983500,
+        "damage": 912,
+        "switches": 2,
+        "replacements": 1,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 5,
+        "stat_moves": 4,
+        "moves": {
+          "Calm Mind": 1,
+          "Vacuum Wave": 3,
+          "Psychic": 3,
+          "Crunch": 1,
+          "Earthquake": 5,
+          "Fire Punch": 2,
+          "Bulk Up": 1,
+          "Mach Punch": 2,
+          "Leer": 1
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 11.0,
+        "mean_decision_ms": 335.26015217391307
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    9
+  ],
+  "first_seed": 47174,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "minimax": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 15,
+      "decisions": 19,
+      "decision_ns": 2389200900,
+      "damage": 440,
+      "switches": 2,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 6,
+      "priority_moves": 0,
+      "stat_moves": 0,
+      "moves": {
+        "Thunderbolt": 3,
+        "Fire Punch": 1,
+        "Surf": 1,
+        "Psychic": 2
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 7.5,
+      "mean_decision_ms": 125.74741578947368
+    },
+    "mcts": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 15,
+      "decisions": 18,
+      "decision_ns": 5242699400,
+      "damage": 842,
+      "switches": 0,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 3,
+      "stat_moves": 3,
+      "moves": {
+        "Metal Sound": 1,
+        "Vacuum Wave": 3,
+        "Psychic": 3,
+        "Surf": 1,
+        "Ice Beam": 1,
+        "Bulk Up": 1,
+        "Thunderbolt": 1,
+        "Swords Dance": 1,
+        "Earthquake": 1,
+        "Dragon Claw": 1
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 7.5,
+      "mean_decision_ms": 291.2610777777778
+    }
+  },
+  "matchups": {
+    "minimax vs mcts": {
+      "minimax": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 15,
+        "decisions": 19,
+        "decision_ns": 2389200900,
+        "damage": 440,
+        "switches": 2,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 6,
+        "priority_moves": 0,
+        "stat_moves": 0,
+        "moves": {
+          "Thunderbolt": 3,
+          "Fire Punch": 1,
+          "Surf": 1,
+          "Psychic": 2
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 7.5,
+        "mean_decision_ms": 125.74741578947368
+      },
+      "mcts": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 15,
+        "decisions": 18,
+        "decision_ns": 5242699400,
+        "damage": 842,
+        "switches": 0,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 3,
+        "stat_moves": 3,
+        "moves": {
+          "Metal Sound": 1,
+          "Vacuum Wave": 3,
+          "Psychic": 3,
+          "Surf": 1,
+          "Ice Beam": 1,
+          "Bulk Up": 1,
+          "Thunderbolt": 1,
+          "Swords Dance": 1,
+          "Earthquake": 1,
+          "Dragon Claw": 1
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 7.5,
+        "mean_decision_ms": 291.2610777777778
+      }
+    }
+  }
+}

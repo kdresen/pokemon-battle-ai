@@ -1,0 +1,125 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    1
+  ],
+  "first_seed": 47035,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "greedy": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 16,
+      "decisions": 20,
+      "decision_ns": 218100,
+      "damage": 734,
+      "switches": 0,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 4,
+      "priority_moves": 7,
+      "stat_moves": 0,
+      "moves": {
+        "Mach Punch": 7,
+        "Thunderbolt": 2,
+        "Surf": 1,
+        "Ice Beam": 2
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 8.0,
+      "mean_decision_ms": 0.010905
+    },
+    "mcts": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 16,
+      "decisions": 19,
+      "decision_ns": 6286486000,
+      "damage": 829,
+      "switches": 1,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 4,
+      "priority_moves": 0,
+      "stat_moves": 3,
+      "moves": {
+        "Fire Punch": 1,
+        "Bulk Up": 1,
+        "Leer": 2,
+        "Psychic": 1,
+        "Ice Beam": 2,
+        "Thunderbolt": 2,
+        "Earthquake": 1,
+        "Surf": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 8.0,
+      "mean_decision_ms": 330.8676842105263
+    }
+  },
+  "matchups": {
+    "greedy vs mcts": {
+      "greedy": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 16,
+        "decisions": 20,
+        "decision_ns": 218100,
+        "damage": 734,
+        "switches": 0,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 4,
+        "priority_moves": 7,
+        "stat_moves": 0,
+        "moves": {
+          "Mach Punch": 7,
+          "Thunderbolt": 2,
+          "Surf": 1,
+          "Ice Beam": 2
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 8.0,
+        "mean_decision_ms": 0.010905
+      },
+      "mcts": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 16,
+        "decisions": 19,
+        "decision_ns": 6286486000,
+        "damage": 829,
+        "switches": 1,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 4,
+        "priority_moves": 0,
+        "stat_moves": 3,
+        "moves": {
+          "Fire Punch": 1,
+          "Bulk Up": 1,
+          "Leer": 2,
+          "Psychic": 1,
+          "Ice Beam": 2,
+          "Thunderbolt": 2,
+          "Earthquake": 1,
+          "Surf": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 8.0,
+        "mean_decision_ms": 330.8676842105263
+      }
+    }
+  }
+}

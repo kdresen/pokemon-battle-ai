@@ -1,0 +1,119 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    9
+  ],
+  "first_seed": 47187,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "minimax": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 11,
+      "decisions": 13,
+      "decision_ns": 1627904900,
+      "damage": 554,
+      "switches": 2,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 0,
+      "stat_moves": 0,
+      "moves": {
+        "Thunderbolt": 3,
+        "Surf": 2,
+        "Ice Beam": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 5.5,
+      "mean_decision_ms": 125.22345384615384
+    },
+    "mcts": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 11,
+      "decisions": 14,
+      "decision_ns": 4916838500,
+      "damage": 542,
+      "switches": 1,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 2,
+      "stat_moves": 2,
+      "moves": {
+        "Metal Sound": 1,
+        "Psychic": 3,
+        "Vacuum Wave": 1,
+        "Ice Beam": 1,
+        "Thunderbolt": 1,
+        "Mach Punch": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 5.5,
+      "mean_decision_ms": 351.20275
+    }
+  },
+  "matchups": {
+    "minimax vs mcts": {
+      "minimax": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 11,
+        "decisions": 13,
+        "decision_ns": 1627904900,
+        "damage": 554,
+        "switches": 2,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 0,
+        "stat_moves": 0,
+        "moves": {
+          "Thunderbolt": 3,
+          "Surf": 2,
+          "Ice Beam": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 5.5,
+        "mean_decision_ms": 125.22345384615384
+      },
+      "mcts": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 11,
+        "decisions": 14,
+        "decision_ns": 4916838500,
+        "damage": 542,
+        "switches": 1,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 2,
+        "stat_moves": 2,
+        "moves": {
+          "Metal Sound": 1,
+          "Psychic": 3,
+          "Vacuum Wave": 1,
+          "Ice Beam": 1,
+          "Thunderbolt": 1,
+          "Mach Punch": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 5.5,
+        "mean_decision_ms": 351.20275
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    11
+  ],
+  "first_seed": 47236,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 17,
+      "decisions": 21,
+      "decision_ns": 81800,
+      "damage": 293,
+      "switches": 5,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 1,
+      "stat_moves": 2,
+      "moves": {
+        "Crunch": 2,
+        "Dragon Claw": 1,
+        "Ice Beam": 1,
+        "Psychic": 1,
+        "Thunderbolt": 1,
+        "Bulk Up": 1,
+        "Surf": 1,
+        "Calm Mind": 1,
+        "Vacuum Wave": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 8.5,
+      "mean_decision_ms": 0.0038952380952380953
+    },
+    "greedy": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 17,
+      "decisions": 19,
+      "decision_ns": 386800,
+      "damage": 912,
+      "switches": 0,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 3,
+      "stat_moves": 1,
+      "moves": {
+        "Psychic": 6,
+        "Earthquake": 2,
+        "Fire Punch": 1,
+        "Mach Punch": 3,
+        "Thunderbolt": 1,
+        "Ice Beam": 1,
+        "Surf": 2
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 8.5,
+      "mean_decision_ms": 0.020357894736842106
+    }
+  },
+  "matchups": {
+    "random vs greedy": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 17,
+        "decisions": 21,
+        "decision_ns": 81800,
+        "damage": 293,
+        "switches": 5,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 1,
+        "stat_moves": 2,
+        "moves": {
+          "Crunch": 2,
+          "Dragon Claw": 1,
+          "Ice Beam": 1,
+          "Psychic": 1,
+          "Thunderbolt": 1,
+          "Bulk Up": 1,
+          "Surf": 1,
+          "Calm Mind": 1,
+          "Vacuum Wave": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 8.5,
+        "mean_decision_ms": 0.0038952380952380953
+      },
+      "greedy": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 17,
+        "decisions": 19,
+        "decision_ns": 386800,
+        "damage": 912,
+        "switches": 0,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 3,
+        "stat_moves": 1,
+        "moves": {
+          "Psychic": 6,
+          "Earthquake": 2,
+          "Fire Punch": 1,
+          "Mach Punch": 3,
+          "Thunderbolt": 1,
+          "Ice Beam": 1,
+          "Surf": 2
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 8.5,
+        "mean_decision_ms": 0.020357894736842106
+      }
+    }
+  }
+}

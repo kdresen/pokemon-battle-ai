@@ -1,0 +1,115 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    9
+  ],
+  "first_seed": 47174,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 12,
+      "decisions": 16,
+      "decision_ns": 30500,
+      "damage": 272,
+      "switches": 2,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 4,
+      "priority_moves": 0,
+      "stat_moves": 3,
+      "moves": {
+        "Leer": 1,
+        "Psychic": 2,
+        "Metal Sound": 2,
+        "Thunderbolt": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 6.0,
+      "mean_decision_ms": 0.00190625
+    },
+    "minimax": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 12,
+      "decisions": 13,
+      "decision_ns": 1462484200,
+      "damage": 842,
+      "switches": 3,
+      "replacements": 1,
+      "passes": 0,
+      "skipped": 0,
+      "priority_moves": 0,
+      "stat_moves": 0,
+      "moves": {
+        "Surf": 5,
+        "Thunderbolt": 2,
+        "Ice Beam": 2
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 6.0,
+      "mean_decision_ms": 112.49878461538461
+    }
+  },
+  "matchups": {
+    "random vs minimax": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 12,
+        "decisions": 16,
+        "decision_ns": 30500,
+        "damage": 272,
+        "switches": 2,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 4,
+        "priority_moves": 0,
+        "stat_moves": 3,
+        "moves": {
+          "Leer": 1,
+          "Psychic": 2,
+          "Metal Sound": 2,
+          "Thunderbolt": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 6.0,
+        "mean_decision_ms": 0.00190625
+      },
+      "minimax": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 12,
+        "decisions": 13,
+        "decision_ns": 1462484200,
+        "damage": 842,
+        "switches": 3,
+        "replacements": 1,
+        "passes": 0,
+        "skipped": 0,
+        "priority_moves": 0,
+        "stat_moves": 0,
+        "moves": {
+          "Surf": 5,
+          "Thunderbolt": 2,
+          "Ice Beam": 2
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 6.0,
+        "mean_decision_ms": 112.49878461538461
+      }
+    }
+  }
+}

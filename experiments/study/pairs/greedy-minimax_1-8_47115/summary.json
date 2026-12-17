@@ -1,0 +1,125 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    8
+  ],
+  "first_seed": 47115,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "greedy": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 12,
+      "decisions": 16,
+      "decision_ns": 133700,
+      "damage": 686,
+      "switches": 0,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 2,
+      "stat_moves": 1,
+      "moves": {
+        "Mach Punch": 2,
+        "Thunderbolt": 1,
+        "Surf": 2,
+        "Earthquake": 1,
+        "Blaze Kick": 1,
+        "Stone Edge": 1,
+        "Crunch": 1
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 6.0,
+      "mean_decision_ms": 0.00835625
+    },
+    "minimax": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 12,
+      "decisions": 15,
+      "decision_ns": 1131996700,
+      "damage": 746,
+      "switches": 2,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 1,
+      "stat_moves": 1,
+      "moves": {
+        "Surf": 3,
+        "Ice Shard": 1,
+        "Crunch": 1,
+        "Swords Dance": 1,
+        "Earthquake": 2
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 6.0,
+      "mean_decision_ms": 75.46644666666667
+    }
+  },
+  "matchups": {
+    "greedy vs minimax": {
+      "greedy": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 12,
+        "decisions": 16,
+        "decision_ns": 133700,
+        "damage": 686,
+        "switches": 0,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 2,
+        "stat_moves": 1,
+        "moves": {
+          "Mach Punch": 2,
+          "Thunderbolt": 1,
+          "Surf": 2,
+          "Earthquake": 1,
+          "Blaze Kick": 1,
+          "Stone Edge": 1,
+          "Crunch": 1
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 6.0,
+        "mean_decision_ms": 0.00835625
+      },
+      "minimax": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 12,
+        "decisions": 15,
+        "decision_ns": 1131996700,
+        "damage": 746,
+        "switches": 2,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 1,
+        "stat_moves": 1,
+        "moves": {
+          "Surf": 3,
+          "Ice Shard": 1,
+          "Crunch": 1,
+          "Swords Dance": 1,
+          "Earthquake": 2
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 6.0,
+        "mean_decision_ms": 75.46644666666667
+      }
+    }
+  }
+}

@@ -1,0 +1,4439 @@
+{
+  "Bulbasaur": {
+    "types": ["Grass", "Poison"],
+    "hp": 105,
+    "attack": 48,
+    "defense": 48,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 45
+  },
+  "Ivysaur": {
+    "types": ["Grass", "Poison"],
+    "hp": 120,
+    "attack": 60,
+    "defense": 61,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 58
+  },
+  "Venusaur": {
+    "types": ["Grass", "Poison"],
+    "hp": 140,
+    "attack": 78,
+    "defense": 79,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 76
+  },
+  "Charmander": {
+    "types": ["Fire"],
+    "hp": 99,
+    "attack": 51,
+    "defense": 43,
+    "sp_attack": 58,
+    "sp_defense": 49,
+    "speed": 63
+  },
+  "Charmeleon": {
+    "types": ["Fire"],
+    "hp": 118,
+    "attack": 62,
+    "defense": 56,
+    "sp_attack": 76,
+    "sp_defense": 63,
+    "speed": 76
+  },
+  "Charizard": {
+    "types": ["Fire", "Flying"],
+    "hp": 138,
+    "attack": 80,
+    "defense": 74,
+    "sp_attack": 102,
+    "sp_defense": 81,
+    "speed": 94
+  },
+  "Squirtle": {
+    "types": ["Water"],
+    "hp": 104,
+    "attack": 47,
+    "defense": 63,
+    "sp_attack": 49,
+    "sp_defense": 62,
+    "speed": 43
+  },
+  "Wartortle": {
+    "types": ["Water"],
+    "hp": 119,
+    "attack": 61,
+    "defense": 76,
+    "sp_attack": 63,
+    "sp_defense": 76,
+    "speed": 56
+  },
+  "Blastoise": {
+    "types": ["Water"],
+    "hp": 139,
+    "attack": 79,
+    "defense": 94,
+    "sp_attack": 81,
+    "sp_defense": 99,
+    "speed": 74
+  },
+  "Caterpie": {
+    "types": ["Bug"],
+    "hp": 105,
+    "attack": 31,
+    "defense": 36,
+    "sp_attack": 22,
+    "sp_defense": 22,
+    "speed": 45
+  },
+  "Metapod": {
+    "types": ["Bug"],
+    "hp": 110,
+    "attack": 22,
+    "defense": 54,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 31
+  },
+  "Butterfree": {
+    "types": ["Bug", "Flying"],
+    "hp": 120,
+    "attack": 45,
+    "defense": 49,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 67
+  },
+  "Weedle": {
+    "types": ["Bug", "Poison"],
+    "hp": 100,
+    "attack": 36,
+    "defense": 31,
+    "sp_attack": 22,
+    "sp_defense": 22,
+    "speed": 49
+  },
+  "Kakuna": {
+    "types": ["Bug", "Poison"],
+    "hp": 105,
+    "attack": 27,
+    "defense": 49,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 36
+  },
+  "Beedrill": {
+    "types": ["Bug", "Poison"],
+    "hp": 125,
+    "attack": 76,
+    "defense": 40,
+    "sp_attack": 45,
+    "sp_defense": 76,
+    "speed": 72
+  },
+  "Pidgey": {
+    "types": ["Normal", "Flying"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 40,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 54
+  },
+  "Pidgeotto": {
+    "types": ["Normal", "Flying"],
+    "hp": 123,
+    "attack": 58,
+    "defense": 54,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 68
+  },
+  "Pidgeot": {
+    "types": ["Normal", "Flying"],
+    "hp": 143,
+    "attack": 76,
+    "defense": 72,
+    "sp_attack": 67,
+    "sp_defense": 67,
+    "speed": 86
+  },
+  "Rattata": {
+    "types": ["Normal"],
+    "hp": 90,
+    "attack": 54,
+    "defense": 36,
+    "sp_attack": 27,
+    "sp_defense": 36,
+    "speed": 69
+  },
+  "Raticate": {
+    "types": ["Normal"],
+    "hp": 115,
+    "attack": 77,
+    "defense": 58,
+    "sp_attack": 49,
+    "sp_defense": 67,
+    "speed": 91
+  },
+  "Spearow": {
+    "types": ["Normal", "Flying"],
+    "hp": 100,
+    "attack": 58,
+    "defense": 31,
+    "sp_attack": 32,
+    "sp_defense": 32,
+    "speed": 67
+  },
+  "Fearow": {
+    "types": ["Normal", "Flying"],
+    "hp": 125,
+    "attack": 85,
+    "defense": 63,
+    "sp_attack": 59,
+    "sp_defense": 59,
+    "speed": 94
+  },
+  "Ekans": {
+    "types": ["Poison"],
+    "hp": 95,
+    "attack": 58,
+    "defense": 44,
+    "sp_attack": 40,
+    "sp_defense": 53,
+    "speed": 54
+  },
+  "Arbok": {
+    "types": ["Poison"],
+    "hp": 120,
+    "attack": 90,
+    "defense": 66,
+    "sp_attack": 63,
+    "sp_defense": 75,
+    "speed": 76
+  },
+  "Pikachu": {
+    "types": ["Electric"],
+    "hp": 95,
+    "attack": 54,
+    "defense": 31,
+    "sp_attack": 49,
+    "sp_defense": 40,
+    "speed": 85
+  },
+  "Raichu": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 85,
+    "defense": 54,
+    "sp_attack": 85,
+    "sp_defense": 76,
+    "speed": 94
+  },
+  "Sandshrew": {
+    "types": ["Ground"],
+    "hp": 110,
+    "attack": 72,
+    "defense": 81,
+    "sp_attack": 22,
+    "sp_defense": 31,
+    "speed": 40
+  },
+  "Sandslash": {
+    "types": ["Ground"],
+    "hp": 135,
+    "attack": 94,
+    "defense": 103,
+    "sp_attack": 45,
+    "sp_defense": 54,
+    "speed": 63
+  },
+  "Nidoran\u2640": {
+    "types": ["Poison"],
+    "hp": 115,
+    "attack": 46,
+    "defense": 51,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 41
+  },
+  "Nidorina": {
+    "types": ["Poison"],
+    "hp": 130,
+    "attack": 60,
+    "defense": 64,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 54
+  },
+  "Nidoqueen": {
+    "types": ["Poison", "Ground"],
+    "hp": 150,
+    "attack": 78,
+    "defense": 82,
+    "sp_attack": 72,
+    "sp_defense": 81,
+    "speed": 72
+  },
+  "Nidoran\u2642": {
+    "types": ["Poison"],
+    "hp": 106,
+    "attack": 55,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 49
+  },
+  "Nidorino": {
+    "types": ["Poison"],
+    "hp": 121,
+    "attack": 69,
+    "defense": 55,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 63
+  },
+  "Nidoking": {
+    "types": ["Poison", "Ground"],
+    "hp": 141,
+    "attack": 87,
+    "defense": 73,
+    "sp_attack": 81,
+    "sp_defense": 72,
+    "speed": 81
+  },
+  "Clefairy": {
+    "types": ["Normal"],
+    "hp": 130,
+    "attack": 45,
+    "defense": 47,
+    "sp_attack": 58,
+    "sp_defense": 63,
+    "speed": 36
+  },
+  "Clefable": {
+    "types": ["Normal"],
+    "hp": 155,
+    "attack": 67,
+    "defense": 70,
+    "sp_attack": 81,
+    "sp_defense": 85,
+    "speed": 58
+  },
+  "Vulpix": {
+    "types": ["Fire"],
+    "hp": 98,
+    "attack": 41,
+    "defense": 40,
+    "sp_attack": 49,
+    "sp_defense": 63,
+    "speed": 63
+  },
+  "Ninetales": {
+    "types": ["Fire"],
+    "hp": 133,
+    "attack": 72,
+    "defense": 72,
+    "sp_attack": 77,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Jigglypuff": {
+    "types": ["Normal"],
+    "hp": 175,
+    "attack": 45,
+    "defense": 22,
+    "sp_attack": 45,
+    "sp_defense": 27,
+    "speed": 22
+  },
+  "Wigglytuff": {
+    "types": ["Normal"],
+    "hp": 200,
+    "attack": 67,
+    "defense": 45,
+    "sp_attack": 72,
+    "sp_defense": 49,
+    "speed": 45
+  },
+  "Zubat": {
+    "types": ["Poison", "Flying"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 36,
+    "sp_attack": 31,
+    "sp_defense": 40,
+    "speed": 54
+  },
+  "Golbat": {
+    "types": ["Poison", "Flying"],
+    "hp": 135,
+    "attack": 76,
+    "defense": 67,
+    "sp_attack": 63,
+    "sp_defense": 72,
+    "speed": 85
+  },
+  "Oddish": {
+    "types": ["Grass", "Poison"],
+    "hp": 105,
+    "attack": 49,
+    "defense": 54,
+    "sp_attack": 72,
+    "sp_defense": 63,
+    "speed": 31
+  },
+  "Gloom": {
+    "types": ["Grass", "Poison"],
+    "hp": 120,
+    "attack": 63,
+    "defense": 67,
+    "sp_attack": 81,
+    "sp_defense": 72,
+    "speed": 40
+  },
+  "Vileplume": {
+    "types": ["Grass", "Poison"],
+    "hp": 135,
+    "attack": 76,
+    "defense": 81,
+    "sp_attack": 94,
+    "sp_defense": 85,
+    "speed": 49
+  },
+  "Paras": {
+    "types": ["Bug", "Grass"],
+    "hp": 95,
+    "attack": 67,
+    "defense": 54,
+    "sp_attack": 45,
+    "sp_defense": 54,
+    "speed": 27
+  },
+  "Parasect": {
+    "types": ["Bug", "Grass"],
+    "hp": 120,
+    "attack": 90,
+    "defense": 76,
+    "sp_attack": 58,
+    "sp_defense": 76,
+    "speed": 31
+  },
+  "Venonat": {
+    "types": ["Bug", "Poison"],
+    "hp": 120,
+    "attack": 54,
+    "defense": 49,
+    "sp_attack": 40,
+    "sp_defense": 54,
+    "speed": 45
+  },
+  "Venomoth": {
+    "types": ["Bug", "Poison"],
+    "hp": 130,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 85,
+    "sp_defense": 72,
+    "speed": 85
+  },
+  "Diglett": {
+    "types": ["Ground"],
+    "hp": 70,
+    "attack": 54,
+    "defense": 27,
+    "sp_attack": 36,
+    "sp_defense": 45,
+    "speed": 90
+  },
+  "Dugtrio": {
+    "types": ["Ground"],
+    "hp": 95,
+    "attack": 94,
+    "defense": 49,
+    "sp_attack": 49,
+    "sp_defense": 67,
+    "speed": 112
+  },
+  "Meowth": {
+    "types": ["Normal"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 36,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 85
+  },
+  "Persian": {
+    "types": ["Normal"],
+    "hp": 125,
+    "attack": 67,
+    "defense": 58,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 108
+  },
+  "Psyduck": {
+    "types": ["Water"],
+    "hp": 110,
+    "attack": 51,
+    "defense": 47,
+    "sp_attack": 63,
+    "sp_defense": 49,
+    "speed": 54
+  },
+  "Golduck": {
+    "types": ["Water"],
+    "hp": 140,
+    "attack": 78,
+    "defense": 74,
+    "sp_attack": 90,
+    "sp_defense": 76,
+    "speed": 81
+  },
+  "Mankey": {
+    "types": ["Fighting"],
+    "hp": 100,
+    "attack": 76,
+    "defense": 36,
+    "sp_attack": 36,
+    "sp_defense": 45,
+    "speed": 67
+  },
+  "Primeape": {
+    "types": ["Fighting"],
+    "hp": 125,
+    "attack": 99,
+    "defense": 58,
+    "sp_attack": 58,
+    "sp_defense": 67,
+    "speed": 90
+  },
+  "Growlithe": {
+    "types": ["Fire"],
+    "hp": 115,
+    "attack": 67,
+    "defense": 45,
+    "sp_attack": 67,
+    "sp_defense": 49,
+    "speed": 58
+  },
+  "Arcanine": {
+    "types": ["Fire"],
+    "hp": 150,
+    "attack": 103,
+    "defense": 76,
+    "sp_attack": 94,
+    "sp_defense": 76,
+    "speed": 90
+  },
+  "Poliwag": {
+    "types": ["Water"],
+    "hp": 100,
+    "attack": 49,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 85
+  },
+  "Poliwhirl": {
+    "types": ["Water"],
+    "hp": 125,
+    "attack": 63,
+    "defense": 63,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 85
+  },
+  "Poliwrath": {
+    "types": ["Water", "Fighting"],
+    "hp": 150,
+    "attack": 81,
+    "defense": 90,
+    "sp_attack": 67,
+    "sp_defense": 85,
+    "speed": 67
+  },
+  "Abra": {
+    "types": ["Psychic"],
+    "hp": 85,
+    "attack": 22,
+    "defense": 18,
+    "sp_attack": 99,
+    "sp_defense": 54,
+    "speed": 85
+  },
+  "Kadabra": {
+    "types": ["Psychic"],
+    "hp": 100,
+    "attack": 36,
+    "defense": 31,
+    "sp_attack": 112,
+    "sp_defense": 67,
+    "speed": 99
+  },
+  "Alakazam": {
+    "types": ["Psychic"],
+    "hp": 115,
+    "attack": 49,
+    "defense": 45,
+    "sp_attack": 126,
+    "sp_defense": 81,
+    "speed": 112
+  },
+  "Machop": {
+    "types": ["Fighting"],
+    "hp": 130,
+    "attack": 76,
+    "defense": 49,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 36
+  },
+  "Machoke": {
+    "types": ["Fighting"],
+    "hp": 140,
+    "attack": 94,
+    "defense": 67,
+    "sp_attack": 49,
+    "sp_defense": 58,
+    "speed": 45
+  },
+  "Machamp": {
+    "types": ["Fighting"],
+    "hp": 150,
+    "attack": 121,
+    "defense": 76,
+    "sp_attack": 63,
+    "sp_defense": 81,
+    "speed": 54
+  },
+  "Bellsprout": {
+    "types": ["Grass", "Poison"],
+    "hp": 110,
+    "attack": 72,
+    "defense": 36,
+    "sp_attack": 67,
+    "sp_defense": 31,
+    "speed": 40
+  },
+  "Weepinbell": {
+    "types": ["Grass", "Poison"],
+    "hp": 125,
+    "attack": 85,
+    "defense": 49,
+    "sp_attack": 81,
+    "sp_defense": 45,
+    "speed": 54
+  },
+  "Victreebel": {
+    "types": ["Grass", "Poison"],
+    "hp": 140,
+    "attack": 99,
+    "defense": 63,
+    "sp_attack": 94,
+    "sp_defense": 58,
+    "speed": 67
+  },
+  "Tentacool": {
+    "types": ["Water", "Poison"],
+    "hp": 100,
+    "attack": 40,
+    "defense": 36,
+    "sp_attack": 49,
+    "sp_defense": 94,
+    "speed": 67
+  },
+  "Tentacruel": {
+    "types": ["Water", "Poison"],
+    "hp": 140,
+    "attack": 67,
+    "defense": 63,
+    "sp_attack": 76,
+    "sp_defense": 112,
+    "speed": 94
+  },
+  "Geodude": {
+    "types": ["Rock", "Ground"],
+    "hp": 100,
+    "attack": 76,
+    "defense": 94,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 22
+  },
+  "Graveler": {
+    "types": ["Rock", "Ground"],
+    "hp": 115,
+    "attack": 90,
+    "defense": 108,
+    "sp_attack": 45,
+    "sp_defense": 45,
+    "speed": 36
+  },
+  "Golem": {
+    "types": ["Rock", "Ground"],
+    "hp": 140,
+    "attack": 103,
+    "defense": 121,
+    "sp_attack": 54,
+    "sp_defense": 63,
+    "speed": 45
+  },
+  "Ponyta": {
+    "types": ["Fire"],
+    "hp": 110,
+    "attack": 81,
+    "defense": 54,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 85
+  },
+  "Rapidash": {
+    "types": ["Fire"],
+    "hp": 125,
+    "attack": 94,
+    "defense": 67,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 99
+  },
+  "Slowpoke": {
+    "types": ["Water", "Psychic"],
+    "hp": 150,
+    "attack": 63,
+    "defense": 63,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 18
+  },
+  "Slowbro": {
+    "types": ["Water", "Psychic"],
+    "hp": 155,
+    "attack": 72,
+    "defense": 103,
+    "sp_attack": 94,
+    "sp_defense": 76,
+    "speed": 31
+  },
+  "Magnemite": {
+    "types": ["Electric", "Steel"],
+    "hp": 85,
+    "attack": 36,
+    "defense": 67,
+    "sp_attack": 90,
+    "sp_defense": 54,
+    "speed": 45
+  },
+  "Magneton": {
+    "types": ["Electric", "Steel"],
+    "hp": 110,
+    "attack": 58,
+    "defense": 90,
+    "sp_attack": 112,
+    "sp_defense": 67,
+    "speed": 67
+  },
+  "Farfetch'd": {
+    "types": ["Normal", "Flying"],
+    "hp": 112,
+    "attack": 85,
+    "defense": 54,
+    "sp_attack": 56,
+    "sp_defense": 60,
+    "speed": 58
+  },
+  "Doduo": {
+    "types": ["Normal", "Flying"],
+    "hp": 95,
+    "attack": 81,
+    "defense": 45,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 72
+  },
+  "Dodrio": {
+    "types": ["Normal", "Flying"],
+    "hp": 120,
+    "attack": 103,
+    "defense": 67,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 103
+  },
+  "Seel": {
+    "types": ["Water"],
+    "hp": 125,
+    "attack": 45,
+    "defense": 54,
+    "sp_attack": 45,
+    "sp_defense": 67,
+    "speed": 45
+  },
+  "Dewgong": {
+    "types": ["Water", "Ice"],
+    "hp": 150,
+    "attack": 67,
+    "defense": 76,
+    "sp_attack": 67,
+    "sp_defense": 90,
+    "speed": 67
+  },
+  "Grimer": {
+    "types": ["Poison"],
+    "hp": 140,
+    "attack": 76,
+    "defense": 49,
+    "sp_attack": 40,
+    "sp_defense": 49,
+    "speed": 27
+  },
+  "Muk": {
+    "types": ["Poison"],
+    "hp": 165,
+    "attack": 99,
+    "defense": 72,
+    "sp_attack": 63,
+    "sp_defense": 94,
+    "speed": 49
+  },
+  "Shellder": {
+    "types": ["Water"],
+    "hp": 90,
+    "attack": 63,
+    "defense": 94,
+    "sp_attack": 45,
+    "sp_defense": 27,
+    "speed": 40
+  },
+  "Cloyster": {
+    "types": ["Water", "Ice"],
+    "hp": 110,
+    "attack": 90,
+    "defense": 166,
+    "sp_attack": 81,
+    "sp_defense": 45,
+    "speed": 67
+  },
+  "Gastly": {
+    "types": ["Ghost", "Poison"],
+    "hp": 90,
+    "attack": 36,
+    "defense": 31,
+    "sp_attack": 94,
+    "sp_defense": 36,
+    "speed": 76
+  },
+  "Haunter": {
+    "types": ["Ghost", "Poison"],
+    "hp": 105,
+    "attack": 49,
+    "defense": 45,
+    "sp_attack": 108,
+    "sp_defense": 54,
+    "speed": 90
+  },
+  "Gengar": {
+    "types": ["Ghost", "Poison"],
+    "hp": 120,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 121,
+    "sp_defense": 72,
+    "speed": 103
+  },
+  "Onix": {
+    "types": ["Rock", "Ground"],
+    "hp": 95,
+    "attack": 45,
+    "defense": 148,
+    "sp_attack": 31,
+    "sp_defense": 45,
+    "speed": 67
+  },
+  "Drowzee": {
+    "types": ["Psychic"],
+    "hp": 120,
+    "attack": 47,
+    "defense": 45,
+    "sp_attack": 43,
+    "sp_defense": 85,
+    "speed": 42
+  },
+  "Hypno": {
+    "types": ["Psychic"],
+    "hp": 145,
+    "attack": 70,
+    "defense": 67,
+    "sp_attack": 70,
+    "sp_defense": 108,
+    "speed": 64
+  },
+  "Krabby": {
+    "types": ["Water"],
+    "hp": 90,
+    "attack": 99,
+    "defense": 85,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 49
+  },
+  "Kingler": {
+    "types": ["Water"],
+    "hp": 115,
+    "attack": 121,
+    "defense": 108,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 72
+  },
+  "Voltorb": {
+    "types": ["Electric"],
+    "hp": 100,
+    "attack": 31,
+    "defense": 49,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 94
+  },
+  "Electrode": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 67,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 139
+  },
+  "Exeggcute": {
+    "types": ["Grass", "Psychic"],
+    "hp": 120,
+    "attack": 40,
+    "defense": 76,
+    "sp_attack": 58,
+    "sp_defense": 45,
+    "speed": 40
+  },
+  "Exeggutor": {
+    "types": ["Grass", "Psychic"],
+    "hp": 155,
+    "attack": 90,
+    "defense": 81,
+    "sp_attack": 117,
+    "sp_defense": 72,
+    "speed": 54
+  },
+  "Cubone": {
+    "types": ["Ground"],
+    "hp": 110,
+    "attack": 49,
+    "defense": 90,
+    "sp_attack": 40,
+    "sp_defense": 49,
+    "speed": 36
+  },
+  "Marowak": {
+    "types": ["Ground"],
+    "hp": 120,
+    "attack": 76,
+    "defense": 103,
+    "sp_attack": 49,
+    "sp_defense": 76,
+    "speed": 45
+  },
+  "Hitmonlee": {
+    "types": ["Fighting"],
+    "hp": 110,
+    "attack": 112,
+    "defense": 52,
+    "sp_attack": 36,
+    "sp_defense": 103,
+    "speed": 82
+  },
+  "Hitmonchan": {
+    "types": ["Fighting"],
+    "hp": 110,
+    "attack": 99,
+    "defense": 75,
+    "sp_attack": 36,
+    "sp_defense": 103,
+    "speed": 72
+  },
+  "Lickitung": {
+    "types": ["Normal"],
+    "hp": 150,
+    "attack": 54,
+    "defense": 72,
+    "sp_attack": 58,
+    "sp_defense": 72,
+    "speed": 31
+  },
+  "Koffing": {
+    "types": ["Poison"],
+    "hp": 100,
+    "attack": 63,
+    "defense": 90,
+    "sp_attack": 58,
+    "sp_defense": 45,
+    "speed": 36
+  },
+  "Weezing": {
+    "types": ["Poison"],
+    "hp": 125,
+    "attack": 85,
+    "defense": 112,
+    "sp_attack": 81,
+    "sp_defense": 67,
+    "speed": 58
+  },
+  "Rhyhorn": {
+    "types": ["Ground", "Rock"],
+    "hp": 140,
+    "attack": 81,
+    "defense": 90,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 27
+  },
+  "Rhydon": {
+    "types": ["Ground", "Rock"],
+    "hp": 165,
+    "attack": 121,
+    "defense": 112,
+    "sp_attack": 45,
+    "sp_defense": 45,
+    "speed": 40
+  },
+  "Chansey": {
+    "types": ["Normal"],
+    "hp": 310,
+    "attack": 9,
+    "defense": 9,
+    "sp_attack": 36,
+    "sp_defense": 99,
+    "speed": 49
+  },
+  "Tangela": {
+    "types": ["Grass"],
+    "hp": 125,
+    "attack": 54,
+    "defense": 108,
+    "sp_attack": 94,
+    "sp_defense": 40,
+    "speed": 58
+  },
+  "Kangaskhan": {
+    "types": ["Normal"],
+    "hp": 165,
+    "attack": 90,
+    "defense": 76,
+    "sp_attack": 40,
+    "sp_defense": 76,
+    "speed": 85
+  },
+  "Horsea": {
+    "types": ["Water"],
+    "hp": 90,
+    "attack": 40,
+    "defense": 67,
+    "sp_attack": 67,
+    "sp_defense": 27,
+    "speed": 58
+  },
+  "Seadra": {
+    "types": ["Water"],
+    "hp": 115,
+    "attack": 63,
+    "defense": 90,
+    "sp_attack": 90,
+    "sp_defense": 45,
+    "speed": 81
+  },
+  "Goldeen": {
+    "types": ["Water"],
+    "hp": 105,
+    "attack": 64,
+    "defense": 58,
+    "sp_attack": 36,
+    "sp_defense": 49,
+    "speed": 61
+  },
+  "Seaking": {
+    "types": ["Water"],
+    "hp": 140,
+    "attack": 87,
+    "defense": 63,
+    "sp_attack": 63,
+    "sp_defense": 76,
+    "speed": 65
+  },
+  "Staryu": {
+    "types": ["Water"],
+    "hp": 90,
+    "attack": 45,
+    "defense": 54,
+    "sp_attack": 67,
+    "sp_defense": 54,
+    "speed": 81
+  },
+  "Starmie": {
+    "types": ["Water", "Psychic"],
+    "hp": 120,
+    "attack": 72,
+    "defense": 81,
+    "sp_attack": 94,
+    "sp_defense": 81,
+    "speed": 108
+  },
+  "Mr. Mime": {
+    "types": ["Psychic"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 63,
+    "sp_attack": 94,
+    "sp_defense": 112,
+    "speed": 85
+  },
+  "Scyther": {
+    "types": ["Bug", "Flying"],
+    "hp": 130,
+    "attack": 103,
+    "defense": 76,
+    "sp_attack": 54,
+    "sp_defense": 76,
+    "speed": 99
+  },
+  "Jynx": {
+    "types": ["Ice", "Psychic"],
+    "hp": 125,
+    "attack": 49,
+    "defense": 36,
+    "sp_attack": 108,
+    "sp_defense": 90,
+    "speed": 90
+  },
+  "Electabuzz": {
+    "types": ["Electric"],
+    "hp": 125,
+    "attack": 79,
+    "defense": 55,
+    "sp_attack": 90,
+    "sp_defense": 81,
+    "speed": 99
+  },
+  "Magmar": {
+    "types": ["Fire"],
+    "hp": 125,
+    "attack": 90,
+    "defense": 55,
+    "sp_attack": 94,
+    "sp_defense": 81,
+    "speed": 88
+  },
+  "Pinsir": {
+    "types": ["Bug"],
+    "hp": 125,
+    "attack": 117,
+    "defense": 94,
+    "sp_attack": 54,
+    "sp_defense": 67,
+    "speed": 81
+  },
+  "Tauros": {
+    "types": ["Normal"],
+    "hp": 135,
+    "attack": 94,
+    "defense": 90,
+    "sp_attack": 40,
+    "sp_defense": 67,
+    "speed": 103
+  },
+  "Magikarp": {
+    "types": ["Water"],
+    "hp": 80,
+    "attack": 13,
+    "defense": 54,
+    "sp_attack": 18,
+    "sp_defense": 22,
+    "speed": 76
+  },
+  "Gyarados": {
+    "types": ["Water", "Flying"],
+    "hp": 155,
+    "attack": 117,
+    "defense": 75,
+    "sp_attack": 58,
+    "sp_defense": 94,
+    "speed": 77
+  },
+  "Lapras": {
+    "types": ["Water", "Ice"],
+    "hp": 190,
+    "attack": 81,
+    "defense": 76,
+    "sp_attack": 81,
+    "sp_defense": 90,
+    "speed": 58
+  },
+  "Ditto": {
+    "types": ["Normal"],
+    "hp": 108,
+    "attack": 47,
+    "defense": 47,
+    "sp_attack": 47,
+    "sp_defense": 47,
+    "speed": 47
+  },
+  "Eevee": {
+    "types": ["Normal"],
+    "hp": 115,
+    "attack": 54,
+    "defense": 49,
+    "sp_attack": 45,
+    "sp_defense": 63,
+    "speed": 54
+  },
+  "Vaporeon": {
+    "types": ["Water"],
+    "hp": 190,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 103,
+    "sp_defense": 90,
+    "speed": 63
+  },
+  "Jolteon": {
+    "types": ["Electric"],
+    "hp": 125,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 103,
+    "sp_defense": 90,
+    "speed": 121
+  },
+  "Flareon": {
+    "types": ["Fire"],
+    "hp": 125,
+    "attack": 121,
+    "defense": 58,
+    "sp_attack": 90,
+    "sp_defense": 103,
+    "speed": 63
+  },
+  "Porygon": {
+    "types": ["Normal"],
+    "hp": 125,
+    "attack": 58,
+    "defense": 67,
+    "sp_attack": 81,
+    "sp_defense": 72,
+    "speed": 40
+  },
+  "Omanyte": {
+    "types": ["Rock", "Water"],
+    "hp": 95,
+    "attack": 40,
+    "defense": 94,
+    "sp_attack": 85,
+    "sp_defense": 54,
+    "speed": 36
+  },
+  "Omastar": {
+    "types": ["Rock", "Water"],
+    "hp": 130,
+    "attack": 58,
+    "defense": 117,
+    "sp_attack": 108,
+    "sp_defense": 67,
+    "speed": 54
+  },
+  "Kabuto": {
+    "types": ["Rock", "Water"],
+    "hp": 90,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 54,
+    "sp_defense": 45,
+    "speed": 54
+  },
+  "Kabutops": {
+    "types": ["Rock", "Water"],
+    "hp": 120,
+    "attack": 108,
+    "defense": 99,
+    "sp_attack": 63,
+    "sp_defense": 67,
+    "speed": 76
+  },
+  "Aerodactyl": {
+    "types": ["Rock", "Flying"],
+    "hp": 140,
+    "attack": 99,
+    "defense": 63,
+    "sp_attack": 58,
+    "sp_defense": 72,
+    "speed": 121
+  },
+  "Snorlax": {
+    "types": ["Normal"],
+    "hp": 220,
+    "attack": 103,
+    "defense": 63,
+    "sp_attack": 63,
+    "sp_defense": 103,
+    "speed": 31
+  },
+  "Articuno": {
+    "types": ["Ice", "Flying"],
+    "hp": 150,
+    "attack": 81,
+    "defense": 94,
+    "sp_attack": 90,
+    "sp_defense": 117,
+    "speed": 81
+  },
+  "Zapdos": {
+    "types": ["Electric", "Flying"],
+    "hp": 150,
+    "attack": 85,
+    "defense": 81,
+    "sp_attack": 117,
+    "sp_defense": 85,
+    "speed": 94
+  },
+  "Moltres": {
+    "types": ["Fire", "Flying"],
+    "hp": 150,
+    "attack": 94,
+    "defense": 85,
+    "sp_attack": 117,
+    "sp_defense": 81,
+    "speed": 85
+  },
+  "Dratini": {
+    "types": ["Dragon"],
+    "hp": 101,
+    "attack": 62,
+    "defense": 45,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 49
+  },
+  "Dragonair": {
+    "types": ["Dragon"],
+    "hp": 121,
+    "attack": 80,
+    "defense": 63,
+    "sp_attack": 67,
+    "sp_defense": 67,
+    "speed": 67
+  },
+  "Dragonite": {
+    "types": ["Dragon", "Flying"],
+    "hp": 151,
+    "attack": 125,
+    "defense": 90,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 76
+  },
+  "Mewtwo": {
+    "types": ["Psychic"],
+    "hp": 166,
+    "attack": 103,
+    "defense": 85,
+    "sp_attack": 143,
+    "sp_defense": 85,
+    "speed": 121
+  },
+  "Mew": {
+    "types": ["Psychic"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Chikorita": {
+    "types": ["Grass"],
+    "hp": 105,
+    "attack": 48,
+    "defense": 63,
+    "sp_attack": 48,
+    "sp_defense": 63,
+    "speed": 45
+  },
+  "Bayleef": {
+    "types": ["Grass"],
+    "hp": 120,
+    "attack": 60,
+    "defense": 76,
+    "sp_attack": 61,
+    "sp_defense": 76,
+    "speed": 58
+  },
+  "Meganium": {
+    "types": ["Grass"],
+    "hp": 140,
+    "attack": 78,
+    "defense": 94,
+    "sp_attack": 79,
+    "sp_defense": 94,
+    "speed": 76
+  },
+  "Cyndaquil": {
+    "types": ["Fire"],
+    "hp": 99,
+    "attack": 51,
+    "defense": 43,
+    "sp_attack": 58,
+    "sp_defense": 49,
+    "speed": 63
+  },
+  "Quilava": {
+    "types": ["Fire"],
+    "hp": 118,
+    "attack": 62,
+    "defense": 56,
+    "sp_attack": 76,
+    "sp_defense": 63,
+    "speed": 76
+  },
+  "Typhlosion": {
+    "types": ["Fire"],
+    "hp": 138,
+    "attack": 80,
+    "defense": 74,
+    "sp_attack": 102,
+    "sp_defense": 81,
+    "speed": 94
+  },
+  "Totodile": {
+    "types": ["Water"],
+    "hp": 110,
+    "attack": 63,
+    "defense": 62,
+    "sp_attack": 44,
+    "sp_defense": 47,
+    "speed": 43
+  },
+  "Croconaw": {
+    "types": ["Water"],
+    "hp": 125,
+    "attack": 76,
+    "defense": 76,
+    "sp_attack": 57,
+    "sp_defense": 61,
+    "speed": 56
+  },
+  "Feraligatr": {
+    "types": ["Water"],
+    "hp": 145,
+    "attack": 99,
+    "defense": 94,
+    "sp_attack": 75,
+    "sp_defense": 79,
+    "speed": 74
+  },
+  "Sentret": {
+    "types": ["Normal"],
+    "hp": 95,
+    "attack": 45,
+    "defense": 35,
+    "sp_attack": 36,
+    "sp_defense": 45,
+    "speed": 22
+  },
+  "Furret": {
+    "types": ["Normal"],
+    "hp": 145,
+    "attack": 72,
+    "defense": 62,
+    "sp_attack": 45,
+    "sp_defense": 54,
+    "speed": 85
+  },
+  "Hoothoot": {
+    "types": ["Normal", "Flying"],
+    "hp": 120,
+    "attack": 31,
+    "defense": 31,
+    "sp_attack": 36,
+    "sp_defense": 54,
+    "speed": 49
+  },
+  "Noctowl": {
+    "types": ["Normal", "Flying"],
+    "hp": 160,
+    "attack": 49,
+    "defense": 49,
+    "sp_attack": 81,
+    "sp_defense": 90,
+    "speed": 67
+  },
+  "Ledyba": {
+    "types": ["Bug", "Flying"],
+    "hp": 100,
+    "attack": 22,
+    "defense": 31,
+    "sp_attack": 40,
+    "sp_defense": 76,
+    "speed": 54
+  },
+  "Ledian": {
+    "types": ["Bug", "Flying"],
+    "hp": 115,
+    "attack": 36,
+    "defense": 49,
+    "sp_attack": 54,
+    "sp_defense": 103,
+    "speed": 81
+  },
+  "Spinarak": {
+    "types": ["Bug", "Poison"],
+    "hp": 100,
+    "attack": 58,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 31
+  },
+  "Ariados": {
+    "types": ["Bug", "Poison"],
+    "hp": 130,
+    "attack": 85,
+    "defense": 67,
+    "sp_attack": 58,
+    "sp_defense": 67,
+    "speed": 40
+  },
+  "Crobat": {
+    "types": ["Poison", "Flying"],
+    "hp": 145,
+    "attack": 85,
+    "defense": 76,
+    "sp_attack": 67,
+    "sp_defense": 76,
+    "speed": 121
+  },
+  "Chinchou": {
+    "types": ["Water", "Electric"],
+    "hp": 135,
+    "attack": 38,
+    "defense": 38,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 64
+  },
+  "Lanturn": {
+    "types": ["Water", "Electric"],
+    "hp": 185,
+    "attack": 56,
+    "defense": 56,
+    "sp_attack": 72,
+    "sp_defense": 72,
+    "speed": 64
+  },
+  "Pichu": {
+    "types": ["Electric"],
+    "hp": 80,
+    "attack": 40,
+    "defense": 18,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 58
+  },
+  "Cleffa": {
+    "types": ["Normal"],
+    "hp": 110,
+    "attack": 27,
+    "defense": 29,
+    "sp_attack": 45,
+    "sp_defense": 54,
+    "speed": 18
+  },
+  "Igglybuff": {
+    "types": ["Normal"],
+    "hp": 150,
+    "attack": 31,
+    "defense": 18,
+    "sp_attack": 40,
+    "sp_defense": 22,
+    "speed": 18
+  },
+  "Togepi": {
+    "types": ["Normal"],
+    "hp": 95,
+    "attack": 22,
+    "defense": 63,
+    "sp_attack": 40,
+    "sp_defense": 63,
+    "speed": 22
+  },
+  "Togetic": {
+    "types": ["Normal", "Flying"],
+    "hp": 115,
+    "attack": 40,
+    "defense": 81,
+    "sp_attack": 76,
+    "sp_defense": 99,
+    "speed": 40
+  },
+  "Natu": {
+    "types": ["Psychic", "Flying"],
+    "hp": 100,
+    "attack": 49,
+    "defense": 45,
+    "sp_attack": 67,
+    "sp_defense": 45,
+    "speed": 67
+  },
+  "Xatu": {
+    "types": ["Psychic", "Flying"],
+    "hp": 125,
+    "attack": 72,
+    "defense": 67,
+    "sp_attack": 90,
+    "sp_defense": 67,
+    "speed": 90
+  },
+  "Mareep": {
+    "types": ["Electric"],
+    "hp": 115,
+    "attack": 40,
+    "defense": 40,
+    "sp_attack": 63,
+    "sp_defense": 45,
+    "speed": 36
+  },
+  "Flaaffy": {
+    "types": ["Electric"],
+    "hp": 130,
+    "attack": 54,
+    "defense": 54,
+    "sp_attack": 76,
+    "sp_defense": 58,
+    "speed": 45
+  },
+  "Ampharos": {
+    "types": ["Electric"],
+    "hp": 150,
+    "attack": 72,
+    "defense": 72,
+    "sp_attack": 108,
+    "sp_defense": 85,
+    "speed": 54
+  },
+  "Bellossom": {
+    "types": ["Grass"],
+    "hp": 135,
+    "attack": 76,
+    "defense": 81,
+    "sp_attack": 85,
+    "sp_defense": 94,
+    "speed": 49
+  },
+  "Marill": {
+    "types": ["Water"],
+    "hp": 130,
+    "attack": 22,
+    "defense": 49,
+    "sp_attack": 22,
+    "sp_defense": 49,
+    "speed": 40
+  },
+  "Azumarill": {
+    "types": ["Water"],
+    "hp": 160,
+    "attack": 49,
+    "defense": 76,
+    "sp_attack": 49,
+    "sp_defense": 76,
+    "speed": 49
+  },
+  "Sudowoodo": {
+    "types": ["Rock"],
+    "hp": 130,
+    "attack": 94,
+    "defense": 108,
+    "sp_attack": 31,
+    "sp_defense": 63,
+    "speed": 31
+  },
+  "Politoed": {
+    "types": ["Water"],
+    "hp": 150,
+    "attack": 72,
+    "defense": 72,
+    "sp_attack": 85,
+    "sp_defense": 94,
+    "speed": 67
+  },
+  "Hoppip": {
+    "types": ["Grass", "Flying"],
+    "hp": 95,
+    "attack": 36,
+    "defense": 40,
+    "sp_attack": 36,
+    "sp_defense": 54,
+    "speed": 49
+  },
+  "Skiploom": {
+    "types": ["Grass", "Flying"],
+    "hp": 115,
+    "attack": 45,
+    "defense": 49,
+    "sp_attack": 45,
+    "sp_defense": 63,
+    "speed": 76
+  },
+  "Jumpluff": {
+    "types": ["Grass", "Flying"],
+    "hp": 135,
+    "attack": 54,
+    "defense": 67,
+    "sp_attack": 54,
+    "sp_defense": 81,
+    "speed": 103
+  },
+  "Aipom": {
+    "types": ["Normal"],
+    "hp": 115,
+    "attack": 67,
+    "defense": 54,
+    "sp_attack": 40,
+    "sp_defense": 54,
+    "speed": 81
+  },
+  "Sunkern": {
+    "types": ["Grass"],
+    "hp": 90,
+    "attack": 31,
+    "defense": 31,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 31
+  },
+  "Sunflora": {
+    "types": ["Grass"],
+    "hp": 135,
+    "attack": 72,
+    "defense": 54,
+    "sp_attack": 99,
+    "sp_defense": 81,
+    "speed": 31
+  },
+  "Yanma": {
+    "types": ["Bug", "Flying"],
+    "hp": 125,
+    "attack": 63,
+    "defense": 45,
+    "sp_attack": 72,
+    "sp_defense": 45,
+    "speed": 90
+  },
+  "Wooper": {
+    "types": ["Water", "Ground"],
+    "hp": 115,
+    "attack": 45,
+    "defense": 45,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 18
+  },
+  "Quagsire": {
+    "types": ["Water", "Ground"],
+    "hp": 155,
+    "attack": 81,
+    "defense": 81,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 36
+  },
+  "Espeon": {
+    "types": ["Psychic"],
+    "hp": 125,
+    "attack": 63,
+    "defense": 58,
+    "sp_attack": 121,
+    "sp_defense": 90,
+    "speed": 103
+  },
+  "Umbreon": {
+    "types": ["Dark"],
+    "hp": 155,
+    "attack": 63,
+    "defense": 103,
+    "sp_attack": 58,
+    "sp_defense": 121,
+    "speed": 63
+  },
+  "Murkrow": {
+    "types": ["Dark", "Flying"],
+    "hp": 120,
+    "attack": 81,
+    "defense": 42,
+    "sp_attack": 81,
+    "sp_defense": 42,
+    "speed": 86
+  },
+  "Slowking": {
+    "types": ["Water", "Psychic"],
+    "hp": 155,
+    "attack": 72,
+    "defense": 76,
+    "sp_attack": 94,
+    "sp_defense": 103,
+    "speed": 31
+  },
+  "Misdreavus": {
+    "types": ["Ghost"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 81,
+    "sp_defense": 81,
+    "speed": 81
+  },
+  "Unown": {
+    "types": ["Psychic"],
+    "hp": 108,
+    "attack": 69,
+    "defense": 47,
+    "sp_attack": 69,
+    "sp_defense": 47,
+    "speed": 47
+  },
+  "Wobbuffet": {
+    "types": ["Psychic"],
+    "hp": 250,
+    "attack": 34,
+    "defense": 56,
+    "sp_attack": 34,
+    "sp_defense": 56,
+    "speed": 34
+  },
+  "Girafarig": {
+    "types": ["Normal", "Psychic"],
+    "hp": 130,
+    "attack": 76,
+    "defense": 63,
+    "sp_attack": 85,
+    "sp_defense": 63,
+    "speed": 81
+  },
+  "Pineco": {
+    "types": ["Bug"],
+    "hp": 110,
+    "attack": 63,
+    "defense": 85,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 18
+  },
+  "Forretress": {
+    "types": ["Bug", "Steel"],
+    "hp": 135,
+    "attack": 85,
+    "defense": 130,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 40
+  },
+  "Dunsparce": {
+    "types": ["Normal"],
+    "hp": 160,
+    "attack": 67,
+    "defense": 67,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 45
+  },
+  "Gligar": {
+    "types": ["Ground", "Flying"],
+    "hp": 125,
+    "attack": 72,
+    "defense": 99,
+    "sp_attack": 36,
+    "sp_defense": 63,
+    "speed": 81
+  },
+  "Steelix": {
+    "types": ["Steel", "Ground"],
+    "hp": 135,
+    "attack": 81,
+    "defense": 184,
+    "sp_attack": 54,
+    "sp_defense": 63,
+    "speed": 31
+  },
+  "Snubbull": {
+    "types": ["Normal"],
+    "hp": 120,
+    "attack": 76,
+    "defense": 49,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 31
+  },
+  "Granbull": {
+    "types": ["Normal"],
+    "hp": 150,
+    "attack": 112,
+    "defense": 72,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 45
+  },
+  "Qwilfish": {
+    "types": ["Water", "Poison"],
+    "hp": 125,
+    "attack": 90,
+    "defense": 81,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 81
+  },
+  "Scizor": {
+    "types": ["Bug", "Steel"],
+    "hp": 130,
+    "attack": 121,
+    "defense": 94,
+    "sp_attack": 54,
+    "sp_defense": 76,
+    "speed": 63
+  },
+  "Shuckle": {
+    "types": ["Bug", "Rock"],
+    "hp": 80,
+    "attack": 13,
+    "defense": 211,
+    "sp_attack": 13,
+    "sp_defense": 211,
+    "speed": 9
+  },
+  "Heracross": {
+    "types": ["Bug", "Fighting"],
+    "hp": 140,
+    "attack": 117,
+    "defense": 72,
+    "sp_attack": 40,
+    "sp_defense": 90,
+    "speed": 81
+  },
+  "Sneasel": {
+    "types": ["Dark", "Ice"],
+    "hp": 115,
+    "attack": 90,
+    "defense": 54,
+    "sp_attack": 36,
+    "sp_defense": 72,
+    "speed": 108
+  },
+  "Teddiursa": {
+    "types": ["Normal"],
+    "hp": 120,
+    "attack": 76,
+    "defense": 49,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 40
+  },
+  "Ursaring": {
+    "types": ["Normal"],
+    "hp": 150,
+    "attack": 121,
+    "defense": 72,
+    "sp_attack": 72,
+    "sp_defense": 72,
+    "speed": 54
+  },
+  "Slugma": {
+    "types": ["Fire"],
+    "hp": 100,
+    "attack": 40,
+    "defense": 40,
+    "sp_attack": 67,
+    "sp_defense": 40,
+    "speed": 22
+  },
+  "Magcargo": {
+    "types": ["Fire", "Rock"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 112,
+    "sp_attack": 85,
+    "sp_defense": 76,
+    "speed": 31
+  },
+  "Swinub": {
+    "types": ["Ice", "Ground"],
+    "hp": 110,
+    "attack": 49,
+    "defense": 40,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 49
+  },
+  "Piloswine": {
+    "types": ["Ice", "Ground"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 76,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 49
+  },
+  "Corsola": {
+    "types": ["Water", "Rock"],
+    "hp": 125,
+    "attack": 54,
+    "defense": 90,
+    "sp_attack": 63,
+    "sp_defense": 90,
+    "speed": 36
+  },
+  "Remoraid": {
+    "types": ["Water"],
+    "hp": 95,
+    "attack": 63,
+    "defense": 36,
+    "sp_attack": 63,
+    "sp_defense": 36,
+    "speed": 63
+  },
+  "Octillery": {
+    "types": ["Water"],
+    "hp": 135,
+    "attack": 99,
+    "defense": 72,
+    "sp_attack": 99,
+    "sp_defense": 72,
+    "speed": 45
+  },
+  "Delibird": {
+    "types": ["Ice", "Flying"],
+    "hp": 105,
+    "attack": 54,
+    "defense": 45,
+    "sp_attack": 63,
+    "sp_defense": 45,
+    "speed": 72
+  },
+  "Mantine": {
+    "types": ["Water", "Flying"],
+    "hp": 145,
+    "attack": 40,
+    "defense": 67,
+    "sp_attack": 76,
+    "sp_defense": 130,
+    "speed": 67
+  },
+  "Skarmory": {
+    "types": ["Steel", "Flying"],
+    "hp": 125,
+    "attack": 76,
+    "defense": 130,
+    "sp_attack": 40,
+    "sp_defense": 67,
+    "speed": 67
+  },
+  "Houndour": {
+    "types": ["Dark", "Fire"],
+    "hp": 105,
+    "attack": 58,
+    "defense": 31,
+    "sp_attack": 76,
+    "sp_defense": 49,
+    "speed": 63
+  },
+  "Houndoom": {
+    "types": ["Dark", "Fire"],
+    "hp": 135,
+    "attack": 85,
+    "defense": 49,
+    "sp_attack": 103,
+    "sp_defense": 76,
+    "speed": 90
+  },
+  "Kingdra": {
+    "types": ["Water", "Dragon"],
+    "hp": 135,
+    "attack": 90,
+    "defense": 90,
+    "sp_attack": 90,
+    "sp_defense": 90,
+    "speed": 81
+  },
+  "Phanpy": {
+    "types": ["Ground"],
+    "hp": 150,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 40
+  },
+  "Donphan": {
+    "types": ["Ground"],
+    "hp": 150,
+    "attack": 112,
+    "defense": 112,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 49
+  },
+  "Porygon2": {
+    "types": ["Normal"],
+    "hp": 145,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 99,
+    "sp_defense": 90,
+    "speed": 58
+  },
+  "Stantler": {
+    "types": ["Normal"],
+    "hp": 133,
+    "attack": 90,
+    "defense": 60,
+    "sp_attack": 81,
+    "sp_defense": 63,
+    "speed": 81
+  },
+  "Smeargle": {
+    "types": ["Normal"],
+    "hp": 115,
+    "attack": 22,
+    "defense": 36,
+    "sp_attack": 22,
+    "sp_defense": 45,
+    "speed": 72
+  },
+  "Tyrogue": {
+    "types": ["Fighting"],
+    "hp": 95,
+    "attack": 36,
+    "defense": 36,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 36
+  },
+  "Hitmontop": {
+    "types": ["Fighting"],
+    "hp": 110,
+    "attack": 90,
+    "defense": 90,
+    "sp_attack": 36,
+    "sp_defense": 103,
+    "speed": 67
+  },
+  "Smoochum": {
+    "types": ["Ice", "Psychic"],
+    "hp": 105,
+    "attack": 31,
+    "defense": 18,
+    "sp_attack": 81,
+    "sp_defense": 63,
+    "speed": 63
+  },
+  "Elekid": {
+    "types": ["Electric"],
+    "hp": 105,
+    "attack": 61,
+    "defense": 37,
+    "sp_attack": 63,
+    "sp_defense": 54,
+    "speed": 90
+  },
+  "Magby": {
+    "types": ["Fire"],
+    "hp": 105,
+    "attack": 72,
+    "defense": 37,
+    "sp_attack": 67,
+    "sp_defense": 54,
+    "speed": 79
+  },
+  "Miltank": {
+    "types": ["Normal"],
+    "hp": 155,
+    "attack": 76,
+    "defense": 99,
+    "sp_attack": 40,
+    "sp_defense": 67,
+    "speed": 94
+  },
+  "Blissey": {
+    "types": ["Normal"],
+    "hp": 315,
+    "attack": 13,
+    "defense": 13,
+    "sp_attack": 72,
+    "sp_defense": 126,
+    "speed": 54
+  },
+  "Raikou": {
+    "types": ["Electric"],
+    "hp": 150,
+    "attack": 81,
+    "defense": 72,
+    "sp_attack": 108,
+    "sp_defense": 94,
+    "speed": 108
+  },
+  "Entei": {
+    "types": ["Fire"],
+    "hp": 175,
+    "attack": 108,
+    "defense": 81,
+    "sp_attack": 85,
+    "sp_defense": 72,
+    "speed": 94
+  },
+  "Suicune": {
+    "types": ["Water"],
+    "hp": 160,
+    "attack": 72,
+    "defense": 108,
+    "sp_attack": 85,
+    "sp_defense": 108,
+    "speed": 81
+  },
+  "Larvitar": {
+    "types": ["Rock", "Ground"],
+    "hp": 110,
+    "attack": 62,
+    "defense": 49,
+    "sp_attack": 45,
+    "sp_defense": 49,
+    "speed": 41
+  },
+  "Pupitar": {
+    "types": ["Rock", "Ground"],
+    "hp": 130,
+    "attack": 80,
+    "defense": 67,
+    "sp_attack": 63,
+    "sp_defense": 67,
+    "speed": 50
+  },
+  "Tyranitar": {
+    "types": ["Rock", "Dark"],
+    "hp": 160,
+    "attack": 125,
+    "defense": 103,
+    "sp_attack": 90,
+    "sp_defense": 94,
+    "speed": 59
+  },
+  "Lugia": {
+    "types": ["Psychic", "Flying"],
+    "hp": 166,
+    "attack": 85,
+    "defense": 121,
+    "sp_attack": 85,
+    "sp_defense": 143,
+    "speed": 103
+  },
+  "Ho-Oh": {
+    "types": ["Fire", "Flying"],
+    "hp": 166,
+    "attack": 121,
+    "defense": 85,
+    "sp_attack": 103,
+    "sp_defense": 143,
+    "speed": 85
+  },
+  "Celebi": {
+    "types": ["Psychic", "Grass"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Treecko": {
+    "types": ["Grass"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 36,
+    "sp_attack": 63,
+    "sp_defense": 54,
+    "speed": 67
+  },
+  "Grovyle": {
+    "types": ["Grass"],
+    "hp": 110,
+    "attack": 63,
+    "defense": 45,
+    "sp_attack": 81,
+    "sp_defense": 63,
+    "speed": 90
+  },
+  "Sceptile": {
+    "types": ["Grass"],
+    "hp": 130,
+    "attack": 81,
+    "defense": 63,
+    "sp_attack": 99,
+    "sp_defense": 81,
+    "speed": 112
+  },
+  "Torchic": {
+    "types": ["Fire"],
+    "hp": 105,
+    "attack": 58,
+    "defense": 40,
+    "sp_attack": 67,
+    "sp_defense": 49,
+    "speed": 45
+  },
+  "Combusken": {
+    "types": ["Fire", "Fighting"],
+    "hp": 120,
+    "attack": 81,
+    "defense": 58,
+    "sp_attack": 81,
+    "sp_defense": 58,
+    "speed": 54
+  },
+  "Blaziken": {
+    "types": ["Fire", "Fighting"],
+    "hp": 140,
+    "attack": 112,
+    "defense": 67,
+    "sp_attack": 103,
+    "sp_defense": 67,
+    "speed": 76
+  },
+  "Mudkip": {
+    "types": ["Water"],
+    "hp": 110,
+    "attack": 67,
+    "defense": 49,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 40
+  },
+  "Marshtomp": {
+    "types": ["Water", "Ground"],
+    "hp": 130,
+    "attack": 81,
+    "defense": 67,
+    "sp_attack": 58,
+    "sp_defense": 67,
+    "speed": 49
+  },
+  "Swampert": {
+    "types": ["Water", "Ground"],
+    "hp": 160,
+    "attack": 103,
+    "defense": 85,
+    "sp_attack": 81,
+    "sp_defense": 85,
+    "speed": 58
+  },
+  "Poochyena": {
+    "types": ["Dark"],
+    "hp": 95,
+    "attack": 54,
+    "defense": 36,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 36
+  },
+  "Mightyena": {
+    "types": ["Dark"],
+    "hp": 130,
+    "attack": 85,
+    "defense": 67,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 67
+  },
+  "Zigzagoon": {
+    "types": ["Normal"],
+    "hp": 98,
+    "attack": 31,
+    "defense": 41,
+    "sp_attack": 31,
+    "sp_defense": 41,
+    "speed": 58
+  },
+  "Linoone": {
+    "types": ["Normal"],
+    "hp": 138,
+    "attack": 67,
+    "defense": 59,
+    "sp_attack": 49,
+    "sp_defense": 59,
+    "speed": 94
+  },
+  "Wurmple": {
+    "types": ["Bug"],
+    "hp": 105,
+    "attack": 45,
+    "defense": 36,
+    "sp_attack": 22,
+    "sp_defense": 31,
+    "speed": 22
+  },
+  "Silcoon": {
+    "types": ["Bug"],
+    "hp": 110,
+    "attack": 36,
+    "defense": 54,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 18
+  },
+  "Beautifly": {
+    "types": ["Bug", "Flying"],
+    "hp": 120,
+    "attack": 67,
+    "defense": 49,
+    "sp_attack": 85,
+    "sp_defense": 49,
+    "speed": 63
+  },
+  "Cascoon": {
+    "types": ["Bug"],
+    "hp": 110,
+    "attack": 36,
+    "defense": 54,
+    "sp_attack": 27,
+    "sp_defense": 27,
+    "speed": 18
+  },
+  "Dustox": {
+    "types": ["Bug", "Poison"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 67,
+    "sp_attack": 49,
+    "sp_defense": 85,
+    "speed": 63
+  },
+  "Lotad": {
+    "types": ["Water", "Grass"],
+    "hp": 100,
+    "attack": 31,
+    "defense": 31,
+    "sp_attack": 40,
+    "sp_defense": 49,
+    "speed": 31
+  },
+  "Lombre": {
+    "types": ["Water", "Grass"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 49,
+    "sp_attack": 58,
+    "sp_defense": 67,
+    "speed": 49
+  },
+  "Ludicolo": {
+    "types": ["Water", "Grass"],
+    "hp": 140,
+    "attack": 67,
+    "defense": 67,
+    "sp_attack": 85,
+    "sp_defense": 94,
+    "speed": 67
+  },
+  "Seedot": {
+    "types": ["Grass"],
+    "hp": 100,
+    "attack": 40,
+    "defense": 49,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 31
+  },
+  "Nuzleaf": {
+    "types": ["Grass", "Dark"],
+    "hp": 130,
+    "attack": 67,
+    "defense": 40,
+    "sp_attack": 58,
+    "sp_defense": 40,
+    "speed": 58
+  },
+  "Shiftry": {
+    "types": ["Grass", "Dark"],
+    "hp": 150,
+    "attack": 94,
+    "defense": 58,
+    "sp_attack": 85,
+    "sp_defense": 58,
+    "speed": 76
+  },
+  "Taillow": {
+    "types": ["Normal", "Flying"],
+    "hp": 100,
+    "attack": 54,
+    "defense": 31,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 81
+  },
+  "Swellow": {
+    "types": ["Normal", "Flying"],
+    "hp": 120,
+    "attack": 81,
+    "defense": 58,
+    "sp_attack": 72,
+    "sp_defense": 49,
+    "speed": 117
+  },
+  "Wingull": {
+    "types": ["Water", "Flying"],
+    "hp": 100,
+    "attack": 31,
+    "defense": 31,
+    "sp_attack": 54,
+    "sp_defense": 31,
+    "speed": 81
+  },
+  "Pelipper": {
+    "types": ["Water", "Flying"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 94,
+    "sp_attack": 90,
+    "sp_defense": 67,
+    "speed": 63
+  },
+  "Ralts": {
+    "types": ["Psychic"],
+    "hp": 88,
+    "attack": 27,
+    "defense": 27,
+    "sp_attack": 45,
+    "sp_defense": 36,
+    "speed": 40
+  },
+  "Kirlia": {
+    "types": ["Psychic"],
+    "hp": 98,
+    "attack": 36,
+    "defense": 36,
+    "sp_attack": 63,
+    "sp_defense": 54,
+    "speed": 49
+  },
+  "Gardevoir": {
+    "types": ["Psychic"],
+    "hp": 128,
+    "attack": 63,
+    "defense": 63,
+    "sp_attack": 117,
+    "sp_defense": 108,
+    "speed": 76
+  },
+  "Surskit": {
+    "types": ["Bug", "Water"],
+    "hp": 100,
+    "attack": 31,
+    "defense": 33,
+    "sp_attack": 49,
+    "sp_defense": 51,
+    "speed": 63
+  },
+  "Masquerain": {
+    "types": ["Bug", "Flying"],
+    "hp": 130,
+    "attack": 58,
+    "defense": 60,
+    "sp_attack": 94,
+    "sp_defense": 78,
+    "speed": 76
+  },
+  "Shroomish": {
+    "types": ["Grass"],
+    "hp": 120,
+    "attack": 40,
+    "defense": 58,
+    "sp_attack": 40,
+    "sp_defense": 58,
+    "speed": 36
+  },
+  "Breloom": {
+    "types": ["Grass", "Fighting"],
+    "hp": 120,
+    "attack": 121,
+    "defense": 76,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 67
+  },
+  "Slakoth": {
+    "types": ["Normal"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 31
+  },
+  "Vigoroth": {
+    "types": ["Normal"],
+    "hp": 140,
+    "attack": 76,
+    "defense": 76,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 85
+  },
+  "Slaking": {
+    "types": ["Normal"],
+    "hp": 210,
+    "attack": 148,
+    "defense": 94,
+    "sp_attack": 90,
+    "sp_defense": 63,
+    "speed": 94
+  },
+  "Nincada": {
+    "types": ["Bug", "Ground"],
+    "hp": 91,
+    "attack": 45,
+    "defense": 85,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 40
+  },
+  "Ninjask": {
+    "types": ["Bug", "Flying"],
+    "hp": 121,
+    "attack": 85,
+    "defense": 45,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 148
+  },
+  "Shedinja": {
+    "types": ["Bug", "Ghost"],
+    "hp": 1,
+    "attack": 85,
+    "defense": 45,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 40
+  },
+  "Whismur": {
+    "types": ["Normal"],
+    "hp": 124,
+    "attack": 50,
+    "defense": 25,
+    "sp_attack": 50,
+    "sp_defense": 25,
+    "speed": 29
+  },
+  "Loudred": {
+    "types": ["Normal"],
+    "hp": 144,
+    "attack": 68,
+    "defense": 43,
+    "sp_attack": 68,
+    "sp_defense": 43,
+    "speed": 47
+  },
+  "Exploud": {
+    "types": ["Normal"],
+    "hp": 164,
+    "attack": 86,
+    "defense": 61,
+    "sp_attack": 86,
+    "sp_defense": 61,
+    "speed": 65
+  },
+  "Makuhita": {
+    "types": ["Fighting"],
+    "hp": 132,
+    "attack": 58,
+    "defense": 31,
+    "sp_attack": 22,
+    "sp_defense": 31,
+    "speed": 27
+  },
+  "Hariyama": {
+    "types": ["Fighting"],
+    "hp": 204,
+    "attack": 112,
+    "defense": 58,
+    "sp_attack": 40,
+    "sp_defense": 58,
+    "speed": 49
+  },
+  "Azurill": {
+    "types": ["Normal"],
+    "hp": 110,
+    "attack": 22,
+    "defense": 40,
+    "sp_attack": 22,
+    "sp_defense": 40,
+    "speed": 22
+  },
+  "Nosepass": {
+    "types": ["Rock"],
+    "hp": 90,
+    "attack": 45,
+    "defense": 126,
+    "sp_attack": 45,
+    "sp_defense": 85,
+    "speed": 31
+  },
+  "Skitty": {
+    "types": ["Normal"],
+    "hp": 110,
+    "attack": 45,
+    "defense": 45,
+    "sp_attack": 36,
+    "sp_defense": 36,
+    "speed": 49
+  },
+  "Delcatty": {
+    "types": ["Normal"],
+    "hp": 130,
+    "attack": 63,
+    "defense": 63,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 85
+  },
+  "Sableye": {
+    "types": ["Dark", "Ghost"],
+    "hp": 110,
+    "attack": 72,
+    "defense": 72,
+    "sp_attack": 63,
+    "sp_defense": 63,
+    "speed": 49
+  },
+  "Mawile": {
+    "types": ["Steel"],
+    "hp": 110,
+    "attack": 81,
+    "defense": 81,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 49
+  },
+  "Aron": {
+    "types": ["Steel", "Rock"],
+    "hp": 110,
+    "attack": 67,
+    "defense": 94,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 31
+  },
+  "Lairon": {
+    "types": ["Steel", "Rock"],
+    "hp": 120,
+    "attack": 85,
+    "defense": 130,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 40
+  },
+  "Aggron": {
+    "types": ["Steel", "Rock"],
+    "hp": 130,
+    "attack": 103,
+    "defense": 166,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 49
+  },
+  "Meditite": {
+    "types": ["Fighting", "Psychic"],
+    "hp": 90,
+    "attack": 40,
+    "defense": 54,
+    "sp_attack": 40,
+    "sp_defense": 54,
+    "speed": 58
+  },
+  "Medicham": {
+    "types": ["Fighting", "Psychic"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 72,
+    "sp_attack": 58,
+    "sp_defense": 72,
+    "speed": 76
+  },
+  "Electrike": {
+    "types": ["Electric"],
+    "hp": 100,
+    "attack": 45,
+    "defense": 40,
+    "sp_attack": 63,
+    "sp_defense": 40,
+    "speed": 63
+  },
+  "Manectric": {
+    "types": ["Electric"],
+    "hp": 130,
+    "attack": 72,
+    "defense": 58,
+    "sp_attack": 99,
+    "sp_defense": 58,
+    "speed": 99
+  },
+  "Plusle": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 49,
+    "defense": 40,
+    "sp_attack": 81,
+    "sp_defense": 72,
+    "speed": 90
+  },
+  "Minun": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 40,
+    "defense": 49,
+    "sp_attack": 72,
+    "sp_defense": 81,
+    "speed": 90
+  },
+  "Volbeat": {
+    "types": ["Bug"],
+    "hp": 125,
+    "attack": 70,
+    "defense": 72,
+    "sp_attack": 46,
+    "sp_defense": 81,
+    "speed": 81
+  },
+  "Illumise": {
+    "types": ["Bug"],
+    "hp": 125,
+    "attack": 46,
+    "defense": 72,
+    "sp_attack": 70,
+    "sp_defense": 81,
+    "speed": 81
+  },
+  "Roselia": {
+    "types": ["Grass", "Poison"],
+    "hp": 110,
+    "attack": 58,
+    "defense": 45,
+    "sp_attack": 94,
+    "sp_defense": 76,
+    "speed": 63
+  },
+  "Gulpin": {
+    "types": ["Poison"],
+    "hp": 130,
+    "attack": 43,
+    "defense": 52,
+    "sp_attack": 43,
+    "sp_defense": 52,
+    "speed": 40
+  },
+  "Swalot": {
+    "types": ["Poison"],
+    "hp": 160,
+    "attack": 70,
+    "defense": 79,
+    "sp_attack": 70,
+    "sp_defense": 79,
+    "speed": 54
+  },
+  "Carvanha": {
+    "types": ["Water", "Dark"],
+    "hp": 105,
+    "attack": 85,
+    "defense": 22,
+    "sp_attack": 63,
+    "sp_defense": 22,
+    "speed": 63
+  },
+  "Sharpedo": {
+    "types": ["Water", "Dark"],
+    "hp": 130,
+    "attack": 112,
+    "defense": 40,
+    "sp_attack": 90,
+    "sp_defense": 40,
+    "speed": 90
+  },
+  "Wailmer": {
+    "types": ["Water"],
+    "hp": 190,
+    "attack": 67,
+    "defense": 36,
+    "sp_attack": 67,
+    "sp_defense": 36,
+    "speed": 58
+  },
+  "Wailord": {
+    "types": ["Water"],
+    "hp": 230,
+    "attack": 85,
+    "defense": 45,
+    "sp_attack": 85,
+    "sp_defense": 45,
+    "speed": 58
+  },
+  "Numel": {
+    "types": ["Fire", "Ground"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 40,
+    "sp_attack": 63,
+    "sp_defense": 45,
+    "speed": 36
+  },
+  "Camerupt": {
+    "types": ["Fire", "Ground"],
+    "hp": 130,
+    "attack": 94,
+    "defense": 67,
+    "sp_attack": 99,
+    "sp_defense": 72,
+    "speed": 40
+  },
+  "Torkoal": {
+    "types": ["Fire"],
+    "hp": 130,
+    "attack": 81,
+    "defense": 130,
+    "sp_attack": 81,
+    "sp_defense": 67,
+    "speed": 22
+  },
+  "Spoink": {
+    "types": ["Psychic"],
+    "hp": 120,
+    "attack": 27,
+    "defense": 36,
+    "sp_attack": 67,
+    "sp_defense": 76,
+    "speed": 58
+  },
+  "Grumpig": {
+    "types": ["Psychic"],
+    "hp": 140,
+    "attack": 45,
+    "defense": 63,
+    "sp_attack": 85,
+    "sp_defense": 103,
+    "speed": 76
+  },
+  "Spinda": {
+    "types": ["Normal"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 58
+  },
+  "Trapinch": {
+    "types": ["Ground"],
+    "hp": 105,
+    "attack": 94,
+    "defense": 45,
+    "sp_attack": 45,
+    "sp_defense": 45,
+    "speed": 13
+  },
+  "Vibrava": {
+    "types": ["Ground", "Dragon"],
+    "hp": 110,
+    "attack": 67,
+    "defense": 49,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 67
+  },
+  "Flygon": {
+    "types": ["Ground", "Dragon"],
+    "hp": 140,
+    "attack": 94,
+    "defense": 76,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 94
+  },
+  "Cacnea": {
+    "types": ["Grass"],
+    "hp": 110,
+    "attack": 81,
+    "defense": 40,
+    "sp_attack": 81,
+    "sp_defense": 40,
+    "speed": 36
+  },
+  "Cacturne": {
+    "types": ["Grass", "Dark"],
+    "hp": 130,
+    "attack": 108,
+    "defense": 58,
+    "sp_attack": 108,
+    "sp_defense": 58,
+    "speed": 54
+  },
+  "Swablu": {
+    "types": ["Normal", "Flying"],
+    "hp": 105,
+    "attack": 40,
+    "defense": 58,
+    "sp_attack": 40,
+    "sp_defense": 72,
+    "speed": 49
+  },
+  "Altaria": {
+    "types": ["Dragon", "Flying"],
+    "hp": 135,
+    "attack": 67,
+    "defense": 85,
+    "sp_attack": 67,
+    "sp_defense": 99,
+    "speed": 76
+  },
+  "Zangoose": {
+    "types": ["Normal"],
+    "hp": 133,
+    "attack": 108,
+    "defense": 58,
+    "sp_attack": 58,
+    "sp_defense": 58,
+    "speed": 85
+  },
+  "Seviper": {
+    "types": ["Poison"],
+    "hp": 133,
+    "attack": 94,
+    "defense": 58,
+    "sp_attack": 94,
+    "sp_defense": 58,
+    "speed": 63
+  },
+  "Lunatone": {
+    "types": ["Rock", "Psychic"],
+    "hp": 150,
+    "attack": 54,
+    "defense": 63,
+    "sp_attack": 90,
+    "sp_defense": 81,
+    "speed": 67
+  },
+  "Solrock": {
+    "types": ["Rock", "Psychic"],
+    "hp": 150,
+    "attack": 90,
+    "defense": 81,
+    "sp_attack": 54,
+    "sp_defense": 63,
+    "speed": 67
+  },
+  "Barboach": {
+    "types": ["Water", "Ground"],
+    "hp": 110,
+    "attack": 47,
+    "defense": 43,
+    "sp_attack": 45,
+    "sp_defense": 41,
+    "speed": 58
+  },
+  "Whiscash": {
+    "types": ["Water", "Ground"],
+    "hp": 170,
+    "attack": 74,
+    "defense": 70,
+    "sp_attack": 72,
+    "sp_defense": 68,
+    "speed": 58
+  },
+  "Corphish": {
+    "types": ["Water"],
+    "hp": 103,
+    "attack": 76,
+    "defense": 63,
+    "sp_attack": 49,
+    "sp_defense": 36,
+    "speed": 36
+  },
+  "Crawdaunt": {
+    "types": ["Water", "Dark"],
+    "hp": 123,
+    "attack": 112,
+    "defense": 81,
+    "sp_attack": 85,
+    "sp_defense": 54,
+    "speed": 54
+  },
+  "Baltoy": {
+    "types": ["Ground", "Psychic"],
+    "hp": 100,
+    "attack": 40,
+    "defense": 54,
+    "sp_attack": 40,
+    "sp_defense": 67,
+    "speed": 54
+  },
+  "Claydol": {
+    "types": ["Ground", "Psychic"],
+    "hp": 120,
+    "attack": 67,
+    "defense": 99,
+    "sp_attack": 67,
+    "sp_defense": 112,
+    "speed": 72
+  },
+  "Lileep": {
+    "types": ["Rock", "Grass"],
+    "hp": 126,
+    "attack": 41,
+    "defense": 73,
+    "sp_attack": 59,
+    "sp_defense": 82,
+    "speed": 25
+  },
+  "Cradily": {
+    "types": ["Rock", "Grass"],
+    "hp": 146,
+    "attack": 77,
+    "defense": 91,
+    "sp_attack": 77,
+    "sp_defense": 100,
+    "speed": 43
+  },
+  "Anorith": {
+    "types": ["Rock", "Bug"],
+    "hp": 105,
+    "attack": 90,
+    "defense": 49,
+    "sp_attack": 40,
+    "sp_defense": 49,
+    "speed": 72
+  },
+  "Armaldo": {
+    "types": ["Rock", "Bug"],
+    "hp": 135,
+    "attack": 117,
+    "defense": 94,
+    "sp_attack": 67,
+    "sp_defense": 76,
+    "speed": 45
+  },
+  "Feebas": {
+    "types": ["Water"],
+    "hp": 80,
+    "attack": 18,
+    "defense": 22,
+    "sp_attack": 13,
+    "sp_defense": 54,
+    "speed": 76
+  },
+  "Milotic": {
+    "types": ["Water"],
+    "hp": 155,
+    "attack": 58,
+    "defense": 75,
+    "sp_attack": 94,
+    "sp_defense": 117,
+    "speed": 77
+  },
+  "Castform": {
+    "types": ["Normal"],
+    "hp": 130,
+    "attack": 67,
+    "defense": 67,
+    "sp_attack": 67,
+    "sp_defense": 67,
+    "speed": 67
+  },
+  "Kecleon": {
+    "types": ["Normal"],
+    "hp": 120,
+    "attack": 85,
+    "defense": 67,
+    "sp_attack": 58,
+    "sp_defense": 112,
+    "speed": 40
+  },
+  "Shuppet": {
+    "types": ["Ghost"],
+    "hp": 104,
+    "attack": 72,
+    "defense": 36,
+    "sp_attack": 61,
+    "sp_defense": 34,
+    "speed": 45
+  },
+  "Banette": {
+    "types": ["Ghost"],
+    "hp": 124,
+    "attack": 108,
+    "defense": 63,
+    "sp_attack": 79,
+    "sp_defense": 61,
+    "speed": 63
+  },
+  "Duskull": {
+    "types": ["Ghost"],
+    "hp": 80,
+    "attack": 40,
+    "defense": 85,
+    "sp_attack": 31,
+    "sp_defense": 85,
+    "speed": 27
+  },
+  "Dusclops": {
+    "types": ["Ghost"],
+    "hp": 100,
+    "attack": 67,
+    "defense": 121,
+    "sp_attack": 58,
+    "sp_defense": 121,
+    "speed": 27
+  },
+  "Tropius": {
+    "types": ["Grass", "Flying"],
+    "hp": 159,
+    "attack": 65,
+    "defense": 79,
+    "sp_attack": 69,
+    "sp_defense": 82,
+    "speed": 50
+  },
+  "Chimecho": {
+    "types": ["Psychic"],
+    "hp": 135,
+    "attack": 49,
+    "defense": 76,
+    "sp_attack": 90,
+    "sp_defense": 85,
+    "speed": 63
+  },
+  "Absol": {
+    "types": ["Dark"],
+    "hp": 125,
+    "attack": 121,
+    "defense": 58,
+    "sp_attack": 72,
+    "sp_defense": 58,
+    "speed": 72
+  },
+  "Wynaut": {
+    "types": ["Psychic"],
+    "hp": 155,
+    "attack": 25,
+    "defense": 47,
+    "sp_attack": 25,
+    "sp_defense": 47,
+    "speed": 25
+  },
+  "Snorunt": {
+    "types": ["Ice"],
+    "hp": 110,
+    "attack": 49,
+    "defense": 49,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 49
+  },
+  "Glalie": {
+    "types": ["Ice"],
+    "hp": 140,
+    "attack": 76,
+    "defense": 76,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 76
+  },
+  "Spheal": {
+    "types": ["Ice", "Water"],
+    "hp": 130,
+    "attack": 40,
+    "defense": 49,
+    "sp_attack": 54,
+    "sp_defense": 49,
+    "speed": 27
+  },
+  "Sealeo": {
+    "types": ["Ice", "Water"],
+    "hp": 150,
+    "attack": 58,
+    "defense": 67,
+    "sp_attack": 72,
+    "sp_defense": 67,
+    "speed": 45
+  },
+  "Walrein": {
+    "types": ["Ice", "Water"],
+    "hp": 170,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 90,
+    "sp_defense": 85,
+    "speed": 63
+  },
+  "Clamperl": {
+    "types": ["Water"],
+    "hp": 95,
+    "attack": 62,
+    "defense": 81,
+    "sp_attack": 71,
+    "sp_defense": 54,
+    "speed": 33
+  },
+  "Huntail": {
+    "types": ["Water"],
+    "hp": 115,
+    "attack": 98,
+    "defense": 99,
+    "sp_attack": 89,
+    "sp_defense": 72,
+    "speed": 51
+  },
+  "Gorebyss": {
+    "types": ["Water"],
+    "hp": 115,
+    "attack": 80,
+    "defense": 99,
+    "sp_attack": 107,
+    "sp_defense": 72,
+    "speed": 51
+  },
+  "Relicanth": {
+    "types": ["Water", "Rock"],
+    "hp": 160,
+    "attack": 85,
+    "defense": 121,
+    "sp_attack": 45,
+    "sp_defense": 63,
+    "speed": 54
+  },
+  "Luvdisc": {
+    "types": ["Water"],
+    "hp": 103,
+    "attack": 31,
+    "defense": 54,
+    "sp_attack": 40,
+    "sp_defense": 63,
+    "speed": 91
+  },
+  "Bagon": {
+    "types": ["Dragon"],
+    "hp": 105,
+    "attack": 72,
+    "defense": 58,
+    "sp_attack": 40,
+    "sp_defense": 31,
+    "speed": 49
+  },
+  "Shelgon": {
+    "types": ["Dragon"],
+    "hp": 125,
+    "attack": 90,
+    "defense": 94,
+    "sp_attack": 58,
+    "sp_defense": 49,
+    "speed": 49
+  },
+  "Salamence": {
+    "types": ["Dragon", "Flying"],
+    "hp": 155,
+    "attack": 126,
+    "defense": 76,
+    "sp_attack": 103,
+    "sp_defense": 76,
+    "speed": 94
+  },
+  "Beldum": {
+    "types": ["Steel", "Psychic"],
+    "hp": 100,
+    "attack": 54,
+    "defense": 76,
+    "sp_attack": 36,
+    "sp_defense": 58,
+    "speed": 31
+  },
+  "Metang": {
+    "types": ["Steel", "Psychic"],
+    "hp": 120,
+    "attack": 72,
+    "defense": 94,
+    "sp_attack": 54,
+    "sp_defense": 76,
+    "speed": 49
+  },
+  "Metagross": {
+    "types": ["Steel", "Psychic"],
+    "hp": 140,
+    "attack": 126,
+    "defense": 121,
+    "sp_attack": 90,
+    "sp_defense": 85,
+    "speed": 67
+  },
+  "Regirock": {
+    "types": ["Rock"],
+    "hp": 140,
+    "attack": 94,
+    "defense": 184,
+    "sp_attack": 49,
+    "sp_defense": 94,
+    "speed": 49
+  },
+  "Regice": {
+    "types": ["Ice"],
+    "hp": 140,
+    "attack": 49,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 184,
+    "speed": 49
+  },
+  "Registeel": {
+    "types": ["Steel"],
+    "hp": 140,
+    "attack": 72,
+    "defense": 139,
+    "sp_attack": 72,
+    "sp_defense": 139,
+    "speed": 49
+  },
+  "Latias": {
+    "types": ["Dragon", "Psychic"],
+    "hp": 140,
+    "attack": 76,
+    "defense": 85,
+    "sp_attack": 103,
+    "sp_defense": 121,
+    "speed": 103
+  },
+  "Latios": {
+    "types": ["Dragon", "Psychic"],
+    "hp": 140,
+    "attack": 85,
+    "defense": 76,
+    "sp_attack": 121,
+    "sp_defense": 103,
+    "speed": 103
+  },
+  "Kyogre": {
+    "types": ["Water"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 85,
+    "sp_attack": 139,
+    "sp_defense": 130,
+    "speed": 85
+  },
+  "Groudon": {
+    "types": ["Ground"],
+    "hp": 160,
+    "attack": 139,
+    "defense": 130,
+    "sp_attack": 94,
+    "sp_defense": 85,
+    "speed": 85
+  },
+  "Rayquaza": {
+    "types": ["Dragon", "Flying"],
+    "hp": 165,
+    "attack": 139,
+    "defense": 85,
+    "sp_attack": 139,
+    "sp_defense": 85,
+    "speed": 90
+  },
+  "Jirachi": {
+    "types": ["Steel", "Psychic"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Deoxys": {
+    "types": ["Psychic"],
+    "hp": 110,
+    "attack": 139,
+    "defense": 49,
+    "sp_attack": 139,
+    "sp_defense": 49,
+    "speed": 139
+  },
+  "Turtwig": {
+    "types": ["Grass"],
+    "hp": 115,
+    "attack": 65,
+    "defense": 62,
+    "sp_attack": 45,
+    "sp_defense": 54,
+    "speed": 32
+  },
+  "Grotle": {
+    "types": ["Grass"],
+    "hp": 135,
+    "attack": 84,
+    "defense": 81,
+    "sp_attack": 54,
+    "sp_defense": 63,
+    "speed": 36
+  },
+  "Torterra": {
+    "types": ["Grass", "Ground"],
+    "hp": 155,
+    "attack": 102,
+    "defense": 99,
+    "sp_attack": 72,
+    "sp_defense": 81,
+    "speed": 54
+  },
+  "Chimchar": {
+    "types": ["Fire"],
+    "hp": 104,
+    "attack": 56,
+    "defense": 44,
+    "sp_attack": 56,
+    "sp_defense": 44,
+    "speed": 59
+  },
+  "Monferno": {
+    "types": ["Fire", "Fighting"],
+    "hp": 124,
+    "attack": 74,
+    "defense": 51,
+    "sp_attack": 74,
+    "sp_defense": 51,
+    "speed": 77
+  },
+  "Infernape": {
+    "types": ["Fire", "Fighting"],
+    "hp": 136,
+    "attack": 98,
+    "defense": 68,
+    "sp_attack": 98,
+    "sp_defense": 68,
+    "speed": 101
+  },
+  "Piplup": {
+    "types": ["Water"],
+    "hp": 113,
+    "attack": 50,
+    "defense": 52,
+    "sp_attack": 59,
+    "sp_defense": 54,
+    "speed": 40
+  },
+  "Prinplup": {
+    "types": ["Water"],
+    "hp": 124,
+    "attack": 63,
+    "defense": 65,
+    "sp_attack": 77,
+    "sp_defense": 72,
+    "speed": 49
+  },
+  "Empoleon": {
+    "types": ["Water", "Steel"],
+    "hp": 144,
+    "attack": 81,
+    "defense": 83,
+    "sp_attack": 104,
+    "sp_defense": 95,
+    "speed": 58
+  },
+  "Starly": {
+    "types": ["Normal", "Flying"],
+    "hp": 100,
+    "attack": 54,
+    "defense": 31,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 58
+  },
+  "Staravia": {
+    "types": ["Normal", "Flying"],
+    "hp": 115,
+    "attack": 72,
+    "defense": 49,
+    "sp_attack": 40,
+    "sp_defense": 40,
+    "speed": 76
+  },
+  "Staraptor": {
+    "types": ["Normal", "Flying"],
+    "hp": 145,
+    "attack": 112,
+    "defense": 67,
+    "sp_attack": 49,
+    "sp_defense": 49,
+    "speed": 94
+  },
+  "Bidoof": {
+    "types": ["Normal"],
+    "hp": 119,
+    "attack": 45,
+    "defense": 40,
+    "sp_attack": 36,
+    "sp_defense": 40,
+    "speed": 32
+  },
+  "Bibarel": {
+    "types": ["Normal", "Water"],
+    "hp": 139,
+    "attack": 81,
+    "defense": 58,
+    "sp_attack": 54,
+    "sp_defense": 58,
+    "speed": 68
+  },
+  "Kricketot": {
+    "types": ["Bug"],
+    "hp": 97,
+    "attack": 27,
+    "defense": 41,
+    "sp_attack": 27,
+    "sp_defense": 41,
+    "speed": 27
+  },
+  "Kricketune": {
+    "types": ["Bug"],
+    "hp": 137,
+    "attack": 81,
+    "defense": 50,
+    "sp_attack": 54,
+    "sp_defense": 50,
+    "speed": 63
+  },
+  "Shinx": {
+    "types": ["Electric"],
+    "hp": 105,
+    "attack": 63,
+    "defense": 35,
+    "sp_attack": 40,
+    "sp_defense": 35,
+    "speed": 45
+  },
+  "Luxio": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 81,
+    "defense": 48,
+    "sp_attack": 58,
+    "sp_defense": 48,
+    "speed": 58
+  },
+  "Luxray": {
+    "types": ["Electric"],
+    "hp": 140,
+    "attack": 112,
+    "defense": 75,
+    "sp_attack": 90,
+    "sp_defense": 75,
+    "speed": 67
+  },
+  "Budew": {
+    "types": ["Grass", "Poison"],
+    "hp": 100,
+    "attack": 31,
+    "defense": 36,
+    "sp_attack": 49,
+    "sp_defense": 67,
+    "speed": 54
+  },
+  "Roserade": {
+    "types": ["Grass", "Poison"],
+    "hp": 120,
+    "attack": 67,
+    "defense": 54,
+    "sp_attack": 117,
+    "sp_defense": 99,
+    "speed": 85
+  },
+  "Cranidos": {
+    "types": ["Rock"],
+    "hp": 127,
+    "attack": 117,
+    "defense": 40,
+    "sp_attack": 31,
+    "sp_defense": 31,
+    "speed": 56
+  },
+  "Rampardos": {
+    "types": ["Rock"],
+    "hp": 157,
+    "attack": 153,
+    "defense": 58,
+    "sp_attack": 63,
+    "sp_defense": 49,
+    "speed": 56
+  },
+  "Shieldon": {
+    "types": ["Rock", "Steel"],
+    "hp": 90,
+    "attack": 42,
+    "defense": 110,
+    "sp_attack": 42,
+    "sp_defense": 83,
+    "speed": 31
+  },
+  "Bastiodon": {
+    "types": ["Rock", "Steel"],
+    "hp": 120,
+    "attack": 51,
+    "defense": 155,
+    "sp_attack": 46,
+    "sp_defense": 128,
+    "speed": 31
+  },
+  "Burmy": {
+    "types": ["Bug"],
+    "hp": 100,
+    "attack": 30,
+    "defense": 45,
+    "sp_attack": 30,
+    "sp_defense": 45,
+    "speed": 36
+  },
+  "Wormadam": {
+    "types": ["Bug", "Grass"],
+    "hp": 120,
+    "attack": 57,
+    "defense": 81,
+    "sp_attack": 75,
+    "sp_defense": 99,
+    "speed": 36
+  },
+  "Mothim": {
+    "types": ["Bug", "Flying"],
+    "hp": 130,
+    "attack": 89,
+    "defense": 49,
+    "sp_attack": 89,
+    "sp_defense": 49,
+    "speed": 63
+  },
+  "Combee": {
+    "types": ["Bug", "Flying"],
+    "hp": 90,
+    "attack": 31,
+    "defense": 42,
+    "sp_attack": 31,
+    "sp_defense": 42,
+    "speed": 67
+  },
+  "Vespiquen": {
+    "types": ["Bug", "Flying"],
+    "hp": 130,
+    "attack": 76,
+    "defense": 96,
+    "sp_attack": 76,
+    "sp_defense": 96,
+    "speed": 40
+  },
+  "Pachirisu": {
+    "types": ["Electric"],
+    "hp": 120,
+    "attack": 45,
+    "defense": 67,
+    "sp_attack": 45,
+    "sp_defense": 85,
+    "speed": 90
+  },
+  "Buizel": {
+    "types": ["Water"],
+    "hp": 115,
+    "attack": 63,
+    "defense": 36,
+    "sp_attack": 58,
+    "sp_defense": 31,
+    "speed": 81
+  },
+  "Floatzel": {
+    "types": ["Water"],
+    "hp": 145,
+    "attack": 99,
+    "defense": 54,
+    "sp_attack": 81,
+    "sp_defense": 49,
+    "speed": 108
+  },
+  "Cherubi": {
+    "types": ["Grass"],
+    "hp": 105,
+    "attack": 36,
+    "defense": 45,
+    "sp_attack": 60,
+    "sp_defense": 52,
+    "speed": 36
+  },
+  "Cherrim": {
+    "types": ["Grass"],
+    "hp": 130,
+    "attack": 58,
+    "defense": 67,
+    "sp_attack": 82,
+    "sp_defense": 74,
+    "speed": 81
+  },
+  "Shellos": {
+    "types": ["Water"],
+    "hp": 136,
+    "attack": 47,
+    "defense": 47,
+    "sp_attack": 55,
+    "sp_defense": 60,
+    "speed": 35
+  },
+  "Gastrodon": {
+    "types": ["Water", "Ground"],
+    "hp": 171,
+    "attack": 79,
+    "defense": 65,
+    "sp_attack": 87,
+    "sp_defense": 78,
+    "speed": 39
+  },
+  "Ambipom": {
+    "types": ["Normal"],
+    "hp": 135,
+    "attack": 94,
+    "defense": 63,
+    "sp_attack": 58,
+    "sp_defense": 63,
+    "speed": 108
+  },
+  "Drifloon": {
+    "types": ["Ghost", "Flying"],
+    "hp": 150,
+    "attack": 49,
+    "defense": 35,
+    "sp_attack": 58,
+    "sp_defense": 44,
+    "speed": 67
+  },
+  "Drifblim": {
+    "types": ["Ghost", "Flying"],
+    "hp": 210,
+    "attack": 76,
+    "defense": 44,
+    "sp_attack": 85,
+    "sp_defense": 53,
+    "speed": 76
+  },
+  "Buneary": {
+    "types": ["Normal"],
+    "hp": 115,
+    "attack": 63,
+    "defense": 44,
+    "sp_attack": 44,
+    "sp_defense": 54,
+    "speed": 81
+  },
+  "Lopunny": {
+    "types": ["Normal"],
+    "hp": 125,
+    "attack": 72,
+    "defense": 80,
+    "sp_attack": 53,
+    "sp_defense": 90,
+    "speed": 99
+  },
+  "Mismagius": {
+    "types": ["Ghost"],
+    "hp": 120,
+    "attack": 58,
+    "defense": 58,
+    "sp_attack": 99,
+    "sp_defense": 99,
+    "speed": 99
+  },
+  "Honchkrow": {
+    "types": ["Dark", "Flying"],
+    "hp": 160,
+    "attack": 117,
+    "defense": 51,
+    "sp_attack": 99,
+    "sp_defense": 51,
+    "speed": 68
+  },
+  "Glameow": {
+    "types": ["Normal"],
+    "hp": 109,
+    "attack": 54,
+    "defense": 42,
+    "sp_attack": 42,
+    "sp_defense": 37,
+    "speed": 81
+  },
+  "Purugly": {
+    "types": ["Normal"],
+    "hp": 131,
+    "attack": 78,
+    "defense": 62,
+    "sp_attack": 62,
+    "sp_defense": 57,
+    "speed": 105
+  },
+  "Chingling": {
+    "types": ["Psychic"],
+    "hp": 105,
+    "attack": 31,
+    "defense": 49,
+    "sp_attack": 63,
+    "sp_defense": 49,
+    "speed": 45
+  },
+  "Stunky": {
+    "types": ["Poison", "Dark"],
+    "hp": 123,
+    "attack": 61,
+    "defense": 46,
+    "sp_attack": 41,
+    "sp_defense": 41,
+    "speed": 71
+  },
+  "Skuntank": {
+    "types": ["Poison", "Dark"],
+    "hp": 163,
+    "attack": 88,
+    "defense": 64,
+    "sp_attack": 68,
+    "sp_defense": 59,
+    "speed": 80
+  },
+  "Bronzor": {
+    "types": ["Steel", "Psychic"],
+    "hp": 117,
+    "attack": 26,
+    "defense": 81,
+    "sp_attack": 26,
+    "sp_defense": 81,
+    "speed": 25
+  },
+  "Bronzong": {
+    "types": ["Steel", "Psychic"],
+    "hp": 127,
+    "attack": 84,
+    "defense": 108,
+    "sp_attack": 75,
+    "sp_defense": 108,
+    "speed": 34
+  },
+  "Bonsly": {
+    "types": ["Rock"],
+    "hp": 110,
+    "attack": 76,
+    "defense": 90,
+    "sp_attack": 13,
+    "sp_defense": 45,
+    "speed": 13
+  },
+  "Mime Jr.": {
+    "types": ["Psychic"],
+    "hp": 80,
+    "attack": 27,
+    "defense": 45,
+    "sp_attack": 67,
+    "sp_defense": 85,
+    "speed": 58
+  },
+  "Happiny": {
+    "types": ["Normal"],
+    "hp": 160,
+    "attack": 9,
+    "defense": 9,
+    "sp_attack": 18,
+    "sp_defense": 63,
+    "speed": 31
+  },
+  "Chatot": {
+    "types": ["Normal", "Flying"],
+    "hp": 136,
+    "attack": 63,
+    "defense": 45,
+    "sp_attack": 87,
+    "sp_defense": 42,
+    "speed": 86
+  },
+  "Spiritomb": {
+    "types": ["Ghost", "Dark"],
+    "hp": 110,
+    "attack": 87,
+    "defense": 101,
+    "sp_attack": 87,
+    "sp_defense": 101,
+    "speed": 36
+  },
+  "Gible": {
+    "types": ["Dragon", "Ground"],
+    "hp": 118,
+    "attack": 67,
+    "defense": 45,
+    "sp_attack": 40,
+    "sp_defense": 45,
+    "speed": 42
+  },
+  "Gabite": {
+    "types": ["Dragon", "Ground"],
+    "hp": 128,
+    "attack": 85,
+    "defense": 63,
+    "sp_attack": 49,
+    "sp_defense": 54,
+    "speed": 78
+  },
+  "Garchomp": {
+    "types": ["Dragon", "Ground"],
+    "hp": 168,
+    "attack": 121,
+    "defense": 90,
+    "sp_attack": 76,
+    "sp_defense": 81,
+    "speed": 96
+  },
+  "Munchlax": {
+    "types": ["Normal"],
+    "hp": 195,
+    "attack": 81,
+    "defense": 40,
+    "sp_attack": 40,
+    "sp_defense": 81,
+    "speed": 9
+  },
+  "Riolu": {
+    "types": ["Fighting"],
+    "hp": 100,
+    "attack": 67,
+    "defense": 40,
+    "sp_attack": 36,
+    "sp_defense": 40,
+    "speed": 58
+  },
+  "Lucario": {
+    "types": ["Fighting", "Steel"],
+    "hp": 130,
+    "attack": 103,
+    "defense": 67,
+    "sp_attack": 108,
+    "sp_defense": 67,
+    "speed": 85
+  },
+  "Hippopotas": {
+    "types": ["Ground"],
+    "hp": 128,
+    "attack": 69,
+    "defense": 74,
+    "sp_attack": 38,
+    "sp_defense": 42,
+    "speed": 33
+  },
+  "Hippowdon": {
+    "types": ["Ground"],
+    "hp": 168,
+    "attack": 105,
+    "defense": 110,
+    "sp_attack": 65,
+    "sp_defense": 69,
+    "speed": 46
+  },
+  "Skorupi": {
+    "types": ["Poison", "Bug"],
+    "hp": 100,
+    "attack": 49,
+    "defense": 85,
+    "sp_attack": 31,
+    "sp_defense": 54,
+    "speed": 63
+  },
+  "Drapion": {
+    "types": ["Poison", "Dark"],
+    "hp": 130,
+    "attack": 85,
+    "defense": 103,
+    "sp_attack": 58,
+    "sp_defense": 72,
+    "speed": 90
+  },
+  "Croagunk": {
+    "types": ["Poison", "Fighting"],
+    "hp": 108,
+    "attack": 59,
+    "defense": 40,
+    "sp_attack": 59,
+    "sp_defense": 40,
+    "speed": 49
+  },
+  "Toxicroak": {
+    "types": ["Poison", "Fighting"],
+    "hp": 143,
+    "attack": 99,
+    "defense": 63,
+    "sp_attack": 81,
+    "sp_defense": 63,
+    "speed": 81
+  },
+  "Carnivine": {
+    "types": ["Grass"],
+    "hp": 134,
+    "attack": 94,
+    "defense": 69,
+    "sp_attack": 85,
+    "sp_defense": 69,
+    "speed": 45
+  },
+  "Finneon": {
+    "types": ["Water"],
+    "hp": 109,
+    "attack": 48,
+    "defense": 54,
+    "sp_attack": 48,
+    "sp_defense": 59,
+    "speed": 63
+  },
+  "Lumineon": {
+    "types": ["Water"],
+    "hp": 129,
+    "attack": 66,
+    "defense": 72,
+    "sp_attack": 66,
+    "sp_defense": 81,
+    "speed": 86
+  },
+  "Mantyke": {
+    "types": ["Water", "Flying"],
+    "hp": 105,
+    "attack": 22,
+    "defense": 49,
+    "sp_attack": 58,
+    "sp_defense": 112,
+    "speed": 49
+  },
+  "Snover": {
+    "types": ["Grass", "Ice"],
+    "hp": 120,
+    "attack": 60,
+    "defense": 49,
+    "sp_attack": 60,
+    "sp_defense": 58,
+    "speed": 40
+  },
+  "Abomasnow": {
+    "types": ["Grass", "Ice"],
+    "hp": 150,
+    "attack": 87,
+    "defense": 72,
+    "sp_attack": 87,
+    "sp_defense": 81,
+    "speed": 58
+  },
+  "Weavile": {
+    "types": ["Dark", "Ice"],
+    "hp": 130,
+    "attack": 112,
+    "defense": 63,
+    "sp_attack": 45,
+    "sp_defense": 81,
+    "speed": 117
+  },
+  "Magnezone": {
+    "types": ["Electric", "Steel"],
+    "hp": 130,
+    "attack": 67,
+    "defense": 108,
+    "sp_attack": 121,
+    "sp_defense": 85,
+    "speed": 58
+  },
+  "Lickilicky": {
+    "types": ["Normal"],
+    "hp": 170,
+    "attack": 81,
+    "defense": 90,
+    "sp_attack": 76,
+    "sp_defense": 90,
+    "speed": 49
+  },
+  "Rhyperior": {
+    "types": ["Ground", "Rock"],
+    "hp": 175,
+    "attack": 130,
+    "defense": 121,
+    "sp_attack": 54,
+    "sp_defense": 54,
+    "speed": 40
+  },
+  "Tangrowth": {
+    "types": ["Grass"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 117,
+    "sp_attack": 103,
+    "sp_defense": 49,
+    "speed": 49
+  },
+  "Electivire": {
+    "types": ["Electric"],
+    "hp": 135,
+    "attack": 115,
+    "defense": 64,
+    "sp_attack": 90,
+    "sp_defense": 81,
+    "speed": 90
+  },
+  "Magmortar": {
+    "types": ["Fire"],
+    "hp": 135,
+    "attack": 90,
+    "defense": 64,
+    "sp_attack": 117,
+    "sp_defense": 90,
+    "speed": 79
+  },
+  "Togekiss": {
+    "types": ["Normal", "Flying"],
+    "hp": 145,
+    "attack": 49,
+    "defense": 90,
+    "sp_attack": 112,
+    "sp_defense": 108,
+    "speed": 76
+  },
+  "Yanmega": {
+    "types": ["Bug", "Flying"],
+    "hp": 146,
+    "attack": 72,
+    "defense": 81,
+    "sp_attack": 108,
+    "sp_defense": 54,
+    "speed": 90
+  },
+  "Leafeon": {
+    "types": ["Grass"],
+    "hp": 125,
+    "attack": 103,
+    "defense": 121,
+    "sp_attack": 58,
+    "sp_defense": 63,
+    "speed": 90
+  },
+  "Glaceon": {
+    "types": ["Ice"],
+    "hp": 125,
+    "attack": 58,
+    "defense": 103,
+    "sp_attack": 121,
+    "sp_defense": 90,
+    "speed": 63
+  },
+  "Gliscor": {
+    "types": ["Ground", "Flying"],
+    "hp": 135,
+    "attack": 90,
+    "defense": 117,
+    "sp_attack": 45,
+    "sp_defense": 72,
+    "speed": 90
+  },
+  "Mamoswine": {
+    "types": ["Ice", "Ground"],
+    "hp": 170,
+    "attack": 121,
+    "defense": 76,
+    "sp_attack": 67,
+    "sp_defense": 58,
+    "speed": 76
+  },
+  "Porygon-Z": {
+    "types": ["Normal"],
+    "hp": 145,
+    "attack": 76,
+    "defense": 67,
+    "sp_attack": 126,
+    "sp_defense": 72,
+    "speed": 85
+  },
+  "Gallade": {
+    "types": ["Psychic", "Fighting"],
+    "hp": 128,
+    "attack": 117,
+    "defense": 63,
+    "sp_attack": 63,
+    "sp_defense": 108,
+    "speed": 76
+  },
+  "Probopass": {
+    "types": ["Rock", "Steel"],
+    "hp": 120,
+    "attack": 54,
+    "defense": 135,
+    "sp_attack": 72,
+    "sp_defense": 139,
+    "speed": 40
+  },
+  "Dusknoir": {
+    "types": ["Ghost"],
+    "hp": 105,
+    "attack": 94,
+    "defense": 126,
+    "sp_attack": 63,
+    "sp_defense": 126,
+    "speed": 45
+  },
+  "Froslass": {
+    "types": ["Ice", "Ghost"],
+    "hp": 130,
+    "attack": 76,
+    "defense": 67,
+    "sp_attack": 76,
+    "sp_defense": 67,
+    "speed": 103
+  },
+  "Rotom": {
+    "types": ["Electric", "Ghost"],
+    "hp": 110,
+    "attack": 49,
+    "defense": 73,
+    "sp_attack": 90,
+    "sp_defense": 73,
+    "speed": 86
+  },
+  "Uxie": {
+    "types": ["Psychic"],
+    "hp": 135,
+    "attack": 72,
+    "defense": 121,
+    "sp_attack": 72,
+    "sp_defense": 121,
+    "speed": 90
+  },
+  "Mesprit": {
+    "types": ["Psychic"],
+    "hp": 140,
+    "attack": 99,
+    "defense": 99,
+    "sp_attack": 99,
+    "sp_defense": 99,
+    "speed": 76
+  },
+  "Azelf": {
+    "types": ["Psychic"],
+    "hp": 135,
+    "attack": 117,
+    "defense": 67,
+    "sp_attack": 117,
+    "sp_defense": 67,
+    "speed": 108
+  },
+  "Dialga": {
+    "types": ["Steel", "Dragon"],
+    "hp": 160,
+    "attack": 112,
+    "defense": 112,
+    "sp_attack": 139,
+    "sp_defense": 94,
+    "speed": 85
+  },
+  "Palkia": {
+    "types": ["Water", "Dragon"],
+    "hp": 150,
+    "attack": 112,
+    "defense": 94,
+    "sp_attack": 139,
+    "sp_defense": 112,
+    "speed": 94
+  },
+  "Heatran": {
+    "types": ["Fire", "Steel"],
+    "hp": 151,
+    "attack": 85,
+    "defense": 99,
+    "sp_attack": 121,
+    "sp_defense": 99,
+    "speed": 73
+  },
+  "Regigigas": {
+    "types": ["Normal"],
+    "hp": 170,
+    "attack": 148,
+    "defense": 103,
+    "sp_attack": 76,
+    "sp_defense": 103,
+    "speed": 94
+  },
+  "Giratina": {
+    "types": ["Ghost", "Dragon"],
+    "hp": 210,
+    "attack": 94,
+    "defense": 112,
+    "sp_attack": 94,
+    "sp_defense": 112,
+    "speed": 85
+  },
+  "Cresselia": {
+    "types": ["Psychic"],
+    "hp": 180,
+    "attack": 67,
+    "defense": 103,
+    "sp_attack": 72,
+    "sp_defense": 112,
+    "speed": 81
+  },
+  "Phione": {
+    "types": ["Water"],
+    "hp": 140,
+    "attack": 76,
+    "defense": 76,
+    "sp_attack": 76,
+    "sp_defense": 76,
+    "speed": 76
+  },
+  "Manaphy": {
+    "types": ["Water"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Darkrai": {
+    "types": ["Dark"],
+    "hp": 130,
+    "attack": 85,
+    "defense": 85,
+    "sp_attack": 126,
+    "sp_defense": 85,
+    "speed": 117
+  },
+  "Shaymin": {
+    "types": ["Grass"],
+    "hp": 160,
+    "attack": 94,
+    "defense": 94,
+    "sp_attack": 94,
+    "sp_defense": 94,
+    "speed": 94
+  },
+  "Arceus": {
+    "types": ["Normal"],
+    "hp": 180,
+    "attack": 112,
+    "defense": 112,
+    "sp_attack": 112,
+    "sp_defense": 112,
+    "speed": 112
+  }
+}

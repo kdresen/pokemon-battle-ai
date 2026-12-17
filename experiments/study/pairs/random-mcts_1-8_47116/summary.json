@@ -1,0 +1,129 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    8
+  ],
+  "first_seed": 47116,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 22,
+      "decisions": 26,
+      "decision_ns": 55400,
+      "damage": 294,
+      "switches": 11,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 3,
+      "stat_moves": 4,
+      "moves": {
+        "Mach Punch": 1,
+        "Leer": 2,
+        "Swords Dance": 1,
+        "Earthquake": 2,
+        "Quick Attack": 2,
+        "Growl": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 11.0,
+      "mean_decision_ms": 0.002130769230769231
+    },
+    "mcts": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 22,
+      "decisions": 23,
+      "decision_ns": 12900118000,
+      "damage": 914,
+      "switches": 0,
+      "replacements": 1,
+      "passes": 0,
+      "skipped": 0,
+      "priority_moves": 10,
+      "stat_moves": 4,
+      "moves": {
+        "Quick Attack": 5,
+        "Blaze Kick": 3,
+        "Swords Dance": 1,
+        "Growl": 1,
+        "Surf": 2,
+        "Mach Punch": 5,
+        "Bulk Up": 2,
+        "Fire Punch": 3
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 11.0,
+      "mean_decision_ms": 560.8746956521738
+    }
+  },
+  "matchups": {
+    "random vs mcts": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 22,
+        "decisions": 26,
+        "decision_ns": 55400,
+        "damage": 294,
+        "switches": 11,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 3,
+        "stat_moves": 4,
+        "moves": {
+          "Mach Punch": 1,
+          "Leer": 2,
+          "Swords Dance": 1,
+          "Earthquake": 2,
+          "Quick Attack": 2,
+          "Growl": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 11.0,
+        "mean_decision_ms": 0.002130769230769231
+      },
+      "mcts": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 22,
+        "decisions": 23,
+        "decision_ns": 12900118000,
+        "damage": 914,
+        "switches": 0,
+        "replacements": 1,
+        "passes": 0,
+        "skipped": 0,
+        "priority_moves": 10,
+        "stat_moves": 4,
+        "moves": {
+          "Quick Attack": 5,
+          "Blaze Kick": 3,
+          "Swords Dance": 1,
+          "Growl": 1,
+          "Surf": 2,
+          "Mach Punch": 5,
+          "Bulk Up": 2,
+          "Fire Punch": 3
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 11.0,
+        "mean_decision_ms": 560.8746956521738
+      }
+    }
+  }
+}

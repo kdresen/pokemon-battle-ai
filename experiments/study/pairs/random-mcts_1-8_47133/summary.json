@@ -1,0 +1,133 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    8
+  ],
+  "first_seed": 47133,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 15,
+      "decisions": 19,
+      "decision_ns": 43700,
+      "damage": 376,
+      "switches": 2,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 2,
+      "stat_moves": 4,
+      "moves": {
+        "Thunderbolt": 1,
+        "Psychic": 1,
+        "Surf": 1,
+        "Dragon Claw": 1,
+        "Swords Dance": 3,
+        "Bulk Up": 1,
+        "Ice Shard": 1,
+        "Quick Attack": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 7.5,
+      "mean_decision_ms": 0.0023
+    },
+    "mcts": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 15,
+      "decisions": 17,
+      "decision_ns": 6192605500,
+      "damage": 914,
+      "switches": 0,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 2,
+      "priority_moves": 6,
+      "stat_moves": 2,
+      "moves": {
+        "Quick Attack": 1,
+        "Swords Dance": 1,
+        "Crunch": 1,
+        "Ice Beam": 1,
+        "Surf": 1,
+        "Fire Punch": 2,
+        "Mach Punch": 5,
+        "Bulk Up": 1
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 7.5,
+      "mean_decision_ms": 364.2709117647059
+    }
+  },
+  "matchups": {
+    "random vs mcts": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 15,
+        "decisions": 19,
+        "decision_ns": 43700,
+        "damage": 376,
+        "switches": 2,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 2,
+        "stat_moves": 4,
+        "moves": {
+          "Thunderbolt": 1,
+          "Psychic": 1,
+          "Surf": 1,
+          "Dragon Claw": 1,
+          "Swords Dance": 3,
+          "Bulk Up": 1,
+          "Ice Shard": 1,
+          "Quick Attack": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 7.5,
+        "mean_decision_ms": 0.0023
+      },
+      "mcts": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 15,
+        "decisions": 17,
+        "decision_ns": 6192605500,
+        "damage": 914,
+        "switches": 0,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 2,
+        "priority_moves": 6,
+        "stat_moves": 2,
+        "moves": {
+          "Quick Attack": 1,
+          "Swords Dance": 1,
+          "Crunch": 1,
+          "Ice Beam": 1,
+          "Surf": 1,
+          "Fire Punch": 2,
+          "Mach Punch": 5,
+          "Bulk Up": 1
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 7.5,
+        "mean_decision_ms": 364.2709117647059
+      }
+    }
+  }
+}

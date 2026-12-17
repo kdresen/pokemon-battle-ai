@@ -1,0 +1,123 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    11
+  ],
+  "first_seed": 47225,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 21,
+      "decisions": 25,
+      "decision_ns": 55500,
+      "damage": 311,
+      "switches": 8,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 5,
+      "stat_moves": 0,
+      "moves": {
+        "Thunderbolt": 3,
+        "Mach Punch": 1,
+        "Ice Beam": 2,
+        "Ice Shard": 3,
+        "Vacuum Wave": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 10.5,
+      "mean_decision_ms": 0.00222
+    },
+    "minimax": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 21,
+      "decisions": 22,
+      "decision_ns": 1874592300,
+      "damage": 912,
+      "switches": 2,
+      "replacements": 1,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 5,
+      "stat_moves": 0,
+      "moves": {
+        "Surf": 4,
+        "Ice Shard": 4,
+        "Psychic": 5,
+        "Vacuum Wave": 1,
+        "Ice Beam": 2,
+        "Thunderbolt": 2
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 10.5,
+      "mean_decision_ms": 85.2087409090909
+    }
+  },
+  "matchups": {
+    "random vs minimax": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 21,
+        "decisions": 25,
+        "decision_ns": 55500,
+        "damage": 311,
+        "switches": 8,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 5,
+        "stat_moves": 0,
+        "moves": {
+          "Thunderbolt": 3,
+          "Mach Punch": 1,
+          "Ice Beam": 2,
+          "Ice Shard": 3,
+          "Vacuum Wave": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 10.5,
+        "mean_decision_ms": 0.00222
+      },
+      "minimax": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 21,
+        "decisions": 22,
+        "decision_ns": 1874592300,
+        "damage": 912,
+        "switches": 2,
+        "replacements": 1,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 5,
+        "stat_moves": 0,
+        "moves": {
+          "Surf": 4,
+          "Ice Shard": 4,
+          "Psychic": 5,
+          "Vacuum Wave": 1,
+          "Ice Beam": 2,
+          "Thunderbolt": 2
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 10.5,
+        "mean_decision_ms": 85.2087409090909
+      }
+    }
+  }
+}

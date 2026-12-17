@@ -1,0 +1,121 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    9
+  ],
+  "first_seed": 47179,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "greedy": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 11,
+      "decisions": 14,
+      "decision_ns": 150400,
+      "damage": 655,
+      "switches": 0,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 2,
+      "stat_moves": 0,
+      "moves": {
+        "Fire Punch": 1,
+        "Mach Punch": 2,
+        "Ice Beam": 1,
+        "Thunderbolt": 2,
+        "Surf": 2
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 5.5,
+      "mean_decision_ms": 0.010742857142857143
+    },
+    "mcts": {
+      "wins": 1,
+      "losses": 1,
+      "draws": 0,
+      "turns": 11,
+      "decisions": 14,
+      "decision_ns": 4165424000,
+      "damage": 655,
+      "switches": 0,
+      "replacements": 3,
+      "passes": 0,
+      "skipped": 4,
+      "priority_moves": 0,
+      "stat_moves": 1,
+      "moves": {
+        "Swords Dance": 1,
+        "Dragon Claw": 1,
+        "Thunderbolt": 2,
+        "Fire Punch": 1,
+        "Ice Beam": 2
+      },
+      "battles": 2,
+      "win_rate": 0.5,
+      "mean_turns": 5.5,
+      "mean_decision_ms": 297.53028571428575
+    }
+  },
+  "matchups": {
+    "greedy vs mcts": {
+      "greedy": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 11,
+        "decisions": 14,
+        "decision_ns": 150400,
+        "damage": 655,
+        "switches": 0,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 2,
+        "stat_moves": 0,
+        "moves": {
+          "Fire Punch": 1,
+          "Mach Punch": 2,
+          "Ice Beam": 1,
+          "Thunderbolt": 2,
+          "Surf": 2
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 5.5,
+        "mean_decision_ms": 0.010742857142857143
+      },
+      "mcts": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "turns": 11,
+        "decisions": 14,
+        "decision_ns": 4165424000,
+        "damage": 655,
+        "switches": 0,
+        "replacements": 3,
+        "passes": 0,
+        "skipped": 4,
+        "priority_moves": 0,
+        "stat_moves": 1,
+        "moves": {
+          "Swords Dance": 1,
+          "Dragon Claw": 1,
+          "Thunderbolt": 2,
+          "Fire Punch": 1,
+          "Ice Beam": 2
+        },
+        "battles": 2,
+        "win_rate": 0.5,
+        "mean_turns": 5.5,
+        "mean_decision_ms": 297.53028571428575
+      }
+    }
+  }
+}

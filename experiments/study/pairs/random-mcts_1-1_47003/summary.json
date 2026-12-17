@@ -1,0 +1,133 @@
+{
+  "battles": 2,
+  "draws": 0,
+  "team_ids": [
+    1,
+    1
+  ],
+  "first_seed": 47003,
+  "seed_count": 1,
+  "turn_limit": 200,
+  "agents": {
+    "random": {
+      "wins": 0,
+      "losses": 2,
+      "draws": 0,
+      "turns": 17,
+      "decisions": 21,
+      "decision_ns": 60800,
+      "damage": 465,
+      "switches": 2,
+      "replacements": 4,
+      "passes": 0,
+      "skipped": 3,
+      "priority_moves": 1,
+      "stat_moves": 6,
+      "moves": {
+        "Leer": 3,
+        "Bulk Up": 2,
+        "Fire Punch": 1,
+        "Psychic": 2,
+        "Mach Punch": 1,
+        "Crunch": 1,
+        "Surf": 1,
+        "Thunderbolt": 1
+      },
+      "battles": 2,
+      "win_rate": 0.0,
+      "mean_turns": 8.5,
+      "mean_decision_ms": 0.0028952380952380953
+    },
+    "mcts": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "turns": 17,
+      "decisions": 19,
+      "decision_ns": 11597772600,
+      "damage": 848,
+      "switches": 1,
+      "replacements": 2,
+      "passes": 0,
+      "skipped": 1,
+      "priority_moves": 4,
+      "stat_moves": 2,
+      "moves": {
+        "Leer": 2,
+        "Mach Punch": 4,
+        "Thunderbolt": 1,
+        "Surf": 2,
+        "Ice Beam": 1,
+        "Fire Punch": 1,
+        "Dragon Claw": 2,
+        "Earthquake": 2
+      },
+      "battles": 2,
+      "win_rate": 1.0,
+      "mean_turns": 8.5,
+      "mean_decision_ms": 610.4090842105263
+    }
+  },
+  "matchups": {
+    "random vs mcts": {
+      "random": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0,
+        "turns": 17,
+        "decisions": 21,
+        "decision_ns": 60800,
+        "damage": 465,
+        "switches": 2,
+        "replacements": 4,
+        "passes": 0,
+        "skipped": 3,
+        "priority_moves": 1,
+        "stat_moves": 6,
+        "moves": {
+          "Leer": 3,
+          "Bulk Up": 2,
+          "Fire Punch": 1,
+          "Psychic": 2,
+          "Mach Punch": 1,
+          "Crunch": 1,
+          "Surf": 1,
+          "Thunderbolt": 1
+        },
+        "battles": 2,
+        "win_rate": 0.0,
+        "mean_turns": 8.5,
+        "mean_decision_ms": 0.0028952380952380953
+      },
+      "mcts": {
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "turns": 17,
+        "decisions": 19,
+        "decision_ns": 11597772600,
+        "damage": 848,
+        "switches": 1,
+        "replacements": 2,
+        "passes": 0,
+        "skipped": 1,
+        "priority_moves": 4,
+        "stat_moves": 2,
+        "moves": {
+          "Leer": 2,
+          "Mach Punch": 4,
+          "Thunderbolt": 1,
+          "Surf": 2,
+          "Ice Beam": 1,
+          "Fire Punch": 1,
+          "Dragon Claw": 2,
+          "Earthquake": 2
+        },
+        "battles": 2,
+        "win_rate": 1.0,
+        "mean_turns": 8.5,
+        "mean_decision_ms": 610.4090842105263
+      }
+    }
+  }
+}
